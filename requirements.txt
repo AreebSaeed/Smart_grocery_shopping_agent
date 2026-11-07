@@ -1,0 +1,11 @@
+pandas>=2.2.0
+pydantic>=2.7.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+google-genai>=0.1.0
+openai>=1.30.0
+python-dotenv>=1.0.0
+flask>=3.0.0
+flask-cors>=5.0.0
+pytest>=8.2.0
+matplotlib>=3.8.0
