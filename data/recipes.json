@@ -1,0 +1,4856 @@
+[
+  {
+    "recipe_id": "REC_01",
+    "recipe_name": "Daal Chawal (Lentil Curry with Steamed Rice)",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Comforting yellow and red lentils tempered with cumin and garlic, served with aromatic basmati rice.",
+    "ingredients": [
+      {
+        "name": "National Masoor Dal (Red Lentils)",
+        "quantity": "1 kg",
+        "product_id": "PROD_001"
+      },
+      {
+        "name": "Falak Super Kernel Basmati Rice",
+        "quantity": "1 kg",
+        "product_id": "PROD_006"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "500 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "100 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 50,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chawal",
+      "dum",
+      "desi traditional",
+      "fragrant",
+      "daal chawal (lentil curry with steamed rice)",
+      "festive",
+      "rice"
+    ]
+  },
+  {
+    "recipe_id": "REC_02",
+    "recipe_name": "Chicken Karahi (Wok-Cooked Spiced Chicken)",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Traditional street-style chicken curry prepared with fresh tomatoes, ginger, and green chilies.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Chicken Curry Cut (1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_094"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Juicy Ginger Root (Adrak)",
+        "quantity": "500 g",
+        "product_id": "PROD_053"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "500 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Spicy Green Chilies (Hari Mirch)",
+        "quantity": "250 g",
+        "product_id": "PROD_055"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "desi salan",
+      "gravy",
+      "chicken karahi (wok-cooked spiced chicken)",
+      "karahi",
+      "desi traditional",
+      "spicy",
+      "curry"
+    ]
+  },
+  {
+    "recipe_id": "REC_03",
+    "recipe_name": "Aloo Palak (Potato and Fresh Spinach Sabzi)",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Wholesome curry combining tender potatoes with spiced fresh spinach greens.",
+    "ingredients": [
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "1 kg",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Green Spinach Bunch (Palak)",
+        "quantity": "1 kg",
+        "product_id": "PROD_054"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "100 g",
+        "product_id": "PROD_111"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "vegetables",
+      "sabzi",
+      "desi vegetarian",
+      "fresh produce",
+      "tarkari",
+      "aloo palak (potato and fresh spinach sabzi)"
+    ]
+  },
+  {
+    "recipe_id": "REC_04",
+    "recipe_name": "Lahori Cholay (Spiced Chickpea Curry)",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Hearty spiced chickpea gravy simmered in onion and tomato masala.",
+    "ingredients": [
+      {
+        "name": "Mehran White Chickpeas (Kabuli Chana)",
+        "quantity": "1 kg",
+        "product_id": "PROD_004"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Shan Garam Masala Powder (100g)",
+        "quantity": "100 g",
+        "product_id": "PROD_114"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "lahori cholay (spiced chickpea curry)",
+      "desi traditional"
+    ]
+  },
+  {
+    "recipe_id": "REC_05",
+    "recipe_name": "Karachi Chicken Biryani",
+    "cuisine": "Desi Royal",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian",
+      "gluten-free"
+    ],
+    "servings": 6,
+    "description": "Layered aromatic basmati rice and marinated chicken cooked with whole fragrant spices and potatoes.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Chicken Curry Cut (1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_094"
+      },
+      {
+        "name": "Guard Sella Basmati Rice",
+        "quantity": "1 kg",
+        "product_id": "PROD_007"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "1 kg",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Shan Special Karachi Biryani Recipe Mix",
+        "quantity": "50 g",
+        "product_id": "PROD_115"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 50,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chawal",
+      "dum",
+      "karachi chicken biryani",
+      "fragrant",
+      "festive",
+      "rice",
+      "desi royal"
+    ]
+  },
+  {
+    "recipe_id": "REC_06",
+    "recipe_name": "Classic Desi Breakfast (Paratha, Omelette & Doodh Patti)",
+    "cuisine": "Desi Breakfast",
+    "dietary_tags": [
+      "non-vegetarian",
+      "halal"
+    ],
+    "servings": 2,
+    "description": "Crispy whole wheat paratha, fresh farm egg omelette with green chilies, and brewed Karak milk tea.",
+    "ingredients": [
+      {
+        "name": "Sunridge Chakki Whole Wheat Atta",
+        "quantity": "5 kg",
+        "product_id": "PROD_008"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "12 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Tapal Danedar Black Tea Leaves (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_131"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "1 kg",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Dalda Banaspati Ghee with VTF (1 Kg Pouch)",
+        "quantity": "1 kg",
+        "product_id": "PROD_033"
+      }
+    ],
+    "meal_type": "breakfast",
+    "prep_time_mins": 20,
+    "difficulty": "easy",
+    "course": "Breakfast",
+    "keywords": [
+      "classic desi breakfast (paratha, omelette & doodh patti)",
+      "desi breakfast",
+      "nashta",
+      "eggs",
+      "breakfast",
+      "paratha",
+      "morning"
+    ]
+  },
+  {
+    "recipe_id": "REC_07",
+    "recipe_name": "Restaurant-Style Palak Paneer",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "vegetarian",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Velvety smooth spinach gravy infused with garlic, cumin, and soft Adams cottage cheese cubes.",
+    "ingredients": [
+      {
+        "name": "Adams Paneer Cottage Cheese (250g)",
+        "quantity": "250 g",
+        "product_id": "PROD_084"
+      },
+      {
+        "name": "Fresh Green Spinach Bunch (Palak)",
+        "quantity": "1 kg",
+        "product_id": "PROD_054"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "500 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Nurpur Pure Desi Ghee (Tin 1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_034"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "vegetables",
+      "sabzi",
+      "fresh produce",
+      "desi vegetarian",
+      "tarkari",
+      "restaurant-style palak paneer"
+    ]
+  },
+  {
+    "recipe_id": "REC_08",
+    "recipe_name": "Chicken Matar Qeema (Minced Chicken with Peas)",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Light, flavorful minced chicken sauteed with green garden peas, onions, and ground spices.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Chicken Mince (Qeema 1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_096"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_058"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "desi traditional",
+      "chicken matar qeema (minced chicken with peas)"
+    ]
+  },
+  {
+    "recipe_id": "REC_09",
+    "recipe_name": "Italian Chicken Tomato Penne Pasta",
+    "cuisine": "Italian Fusion",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Al dente Bake Parlor penne pasta tossed with seared chicken breast cubes in rich canned tomato sauce.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Penne Rigate Pasta (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_159"
+      },
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "1 kg",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Mitchell's Canned Tomato Paste (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_148"
+      },
+      {
+        "name": "Borges Extra Virgin Olive Oil 500ml",
+        "quantity": "500 ml",
+        "product_id": "PROD_040"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "500 g",
+        "product_id": "PROD_052"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "italian fusion",
+      "italian chicken tomato penne pasta"
+    ]
+  },
+  {
+    "recipe_id": "REC_10",
+    "recipe_name": "Aloo Matar Gajar (Seasonal Winter Mixed Vegetables)",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Potatoes, green peas, and carrots tossed with cumin seeds and ground turmeric.",
+    "ingredients": [
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "1 kg",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_058"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "100 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "Fresh Green Coriander (Hara Dhaniya)",
+        "quantity": "1 bunch",
+        "product_id": "PROD_056"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "vegetables",
+      "sabzi",
+      "fresh produce",
+      "desi vegetarian",
+      "aloo matar gajar (seasonal winter mixed vegetables)",
+      "tarkari"
+    ]
+  },
+  {
+    "recipe_id": "REC_11",
+    "recipe_name": "Anda Khagina / Ghotala (Spicy Scrambled Eggs with Toast)",
+    "cuisine": "Desi Quick Meals",
+    "dietary_tags": [
+      "non-vegetarian",
+      "halal"
+    ],
+    "servings": 2,
+    "description": "Whisked eggs scrambled with finely diced onions, tomatoes, and green chilies.",
+    "ingredients": [
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "12 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Dawn Plain White Bread Large",
+        "quantity": "1 loaf",
+        "product_id": "PROD_129"
+      },
+      {
+        "name": "Nurpur Salted Butter (200g Block)",
+        "quantity": "200 g",
+        "product_id": "PROD_080"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "anda khagina / ghotala (spicy scrambled eggs with toast)",
+      "desi quick meals"
+    ]
+  },
+  {
+    "recipe_id": "REC_12",
+    "recipe_name": "Royal Beef Nihari (Slow-Simmered Shank Stew)",
+    "cuisine": "Desi Royal",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 6,
+    "description": "Aromatic beef stew slow-cooked overnight with flour thickener and spicy tarka oil.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Beef Bone-in Stew Cut (1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_098"
+      },
+      {
+        "name": "Sunridge Chakki Whole Wheat Atta",
+        "quantity": "5 kg",
+        "product_id": "PROD_008"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Fresh Juicy Ginger Root (Adrak)",
+        "quantity": "500 g",
+        "product_id": "PROD_053"
+      },
+      {
+        "name": "Shan Special Nihari Recipe Mix (60g)",
+        "quantity": "60 g",
+        "product_id": "PROD_117"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 75,
+    "difficulty": "advanced",
+    "course": "Main Course",
+    "keywords": [
+      "slow cook",
+      "traditional",
+      "meat stew",
+      "royal beef nihari (slow-simmered shank stew)",
+      "rich",
+      "desi royal"
+    ]
+  },
+  {
+    "recipe_id": "REC_13",
+    "recipe_name": "Crispy Besan Pakoras (Chickpea Vegetable Fritters)",
+    "cuisine": "Desi Snack",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Crunchy golden gram flour fritters studded with potatoes, onions, and fresh spinach.",
+    "ingredients": [
+      {
+        "name": "National Gram Flour (Besan)",
+        "quantity": "1 kg",
+        "product_id": "PROD_016"
+      },
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "1 kg",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Green Spinach Bunch (Palak)",
+        "quantity": "1 kg",
+        "product_id": "PROD_054"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Evening Snack",
+    "keywords": [
+      "tea time",
+      "refreshment",
+      "desi snack",
+      "appetizer",
+      "crispy besan pakoras (chickpea vegetable fritters)",
+      "street food",
+      "snack"
+    ]
+  },
+  {
+    "recipe_id": "REC_14",
+    "recipe_name": "Plant-Protein Soya Bhurji (Minced Soy Stir-Fry)",
+    "cuisine": "Vegetarian High-Protein",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Minced nutritious soy chunks cooked with diced tomatoes, onions, and warming spices.",
+    "ingredients": [
+      {
+        "name": "Vital Soya Chunks (Plant Protein)",
+        "quantity": "200 g",
+        "product_id": "PROD_013"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "vegetarian high-protein",
+      "plant-protein soya bhurji (minced soy stir-fry)"
+    ]
+  },
+  {
+    "recipe_id": "REC_15",
+    "recipe_name": "Honey Oatmeal Breakfast Bowl",
+    "cuisine": "Continental Breakfast",
+    "dietary_tags": [
+      "vegetarian",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 2,
+    "description": "Warm rolled oats cooked in creamy milk and sweetened with pure natural honey.",
+    "ingredients": [
+      {
+        "name": "Fauji Rolled Oats (Whole Grain)",
+        "quantity": "500 g",
+        "product_id": "PROD_011"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Al-Shifa Natural Pure Bee Honey (250g Jar)",
+        "quantity": "250 g",
+        "product_id": "PROD_133"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "honey oatmeal breakfast bowl",
+      "continental breakfast"
+    ]
+  },
+  {
+    "recipe_id": "REC_16",
+    "recipe_name": "Dhaba Style Daal Mash (White Urad Lentils)",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Dry pan-fried split urad dal garnished with julienned ginger, green chilies, and brown onions.",
+    "ingredients": [
+      {
+        "name": "Mehran Mash Dal Washed (White Urad)",
+        "quantity": "1 kg",
+        "product_id": "PROD_017"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Juicy Ginger Root (Adrak)",
+        "quantity": "500 g",
+        "product_id": "PROD_053"
+      },
+      {
+        "name": "Nurpur Pure Desi Ghee (Tin 1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_034"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 30,
+    "difficulty": "easy",
+    "course": "Main Course",
+    "keywords": [
+      "lentils",
+      "tadka",
+      "healthy",
+      "desi traditional",
+      "comfort food",
+      "dhaba style daal mash (white urad lentils)"
+    ]
+  },
+  {
+    "recipe_id": "REC_17",
+    "recipe_name": "Punjabi Rajma Masala (Red Kidney Bean Curry)",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Creamy simmered red kidney beans in thick onion-tomato gravy flavored with garam masala.",
+    "ingredients": [
+      {
+        "name": "Mehran Rajma Chitra (Kidney Beans)",
+        "quantity": "1 kg",
+        "product_id": "PROD_022"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "desi vegetarian",
+      "punjabi rajma masala (red kidney bean curry)"
+    ]
+  },
+  {
+    "recipe_id": "REC_18",
+    "recipe_name": "Crispy Fish Fry (Surmai Masala)",
+    "cuisine": "Coastal Desi",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Fish fillets marinated in lemon, garlic, red chili, and cumin, shallow fried until crispy.",
+    "ingredients": [
+      {
+        "name": "SeaFresh White Fish Fillet (Surmai / Rahoo 1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_100"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "250 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "500 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Sufi Mustard Cooking Oil (Sarson Ka Tel)",
+        "quantity": "1 L",
+        "product_id": "PROD_036"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "200 g",
+        "product_id": "PROD_110"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "crispy fish fry (surmai masala)",
+      "coastal desi"
+    ]
+  },
+  {
+    "recipe_id": "REC_19",
+    "recipe_name": "Chicken Seekh Kabab Roll",
+    "cuisine": "Desi Street Food",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Pan-seared spiced chicken seekh kababs rolled inside warm parathas with mint yogurt chutney.",
+    "ingredients": [
+      {
+        "name": "K&N's Chicken Seekh Kabab Pack (500g)",
+        "quantity": "500 g",
+        "product_id": "PROD_101"
+      },
+      {
+        "name": "K&N's Frozen Plain Paratha (5 Pieces Pack)",
+        "quantity": "5 pcs",
+        "product_id": "PROD_138"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Fresh Mint Leaves (Podina)",
+        "quantity": "1 bunch",
+        "product_id": "PROD_066"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Evening Snack",
+    "keywords": [
+      "tea time",
+      "desi street food",
+      "appetizer",
+      "chicken seekh kabab roll",
+      "snack",
+      "street food",
+      "refreshment"
+    ]
+  },
+  {
+    "recipe_id": "REC_20",
+    "recipe_name": "Homestyle Beef Shami Kabab",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian",
+      "gluten-free"
+    ],
+    "servings": 6,
+    "description": "Melt-in-mouth patties made with simmered beef mince and split chana dal, pan fried with egg wash.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "National Chana Dal (Split Bengal Gram)",
+        "quantity": "1 kg",
+        "product_id": "PROD_003"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "12 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Evening Snack",
+    "keywords": [
+      "tea time",
+      "homestyle beef shami kabab",
+      "refreshment",
+      "desi traditional",
+      "appetizer",
+      "street food",
+      "snack"
+    ]
+  },
+  {
+    "recipe_id": "REC_21",
+    "recipe_name": "Egg Fried Rice with Vegetables",
+    "cuisine": "Indo-Chinese",
+    "dietary_tags": [
+      "non-vegetarian",
+      "halal"
+    ],
+    "servings": 4,
+    "description": "Wok-tossed basmati rice with scrambled eggs, green cabbage, capsicum, and dark soy sauce.",
+    "ingredients": [
+      {
+        "name": "Falak Super Kernel Basmati Rice",
+        "quantity": "1 kg",
+        "product_id": "PROD_006"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "12 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Fresh Green Cabbage (Band Gobi)",
+        "quantity": "1 kg",
+        "product_id": "PROD_059"
+      },
+      {
+        "name": "Fresh Green Capsicum (Shimla Mirch)",
+        "quantity": "500 g",
+        "product_id": "PROD_061"
+      },
+      {
+        "name": "Shangrila Soy Sauce Bottle (300ml)",
+        "quantity": "300 ml",
+        "product_id": "PROD_127"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 50,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chawal",
+      "dum",
+      "fragrant",
+      "festive",
+      "indo-chinese",
+      "rice",
+      "egg fried rice with vegetables"
+    ]
+  },
+  {
+    "recipe_id": "REC_22",
+    "recipe_name": "Chicken Chowmein (Street-Style Stir-Fry)",
+    "cuisine": "Indo-Chinese",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Kolson spaghetti stir-fried with boneless chicken strips, shredded carrots, and tangy sauces.",
+    "ingredients": [
+      {
+        "name": "Kolson Spaghetti Pasta (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_146"
+      },
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "1 kg",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Fresh Green Cabbage (Band Gobi)",
+        "quantity": "1 kg",
+        "product_id": "PROD_059"
+      },
+      {
+        "name": "Shangrila Chilli Sauce Bottle (300ml)",
+        "quantity": "300 ml",
+        "product_id": "PROD_128"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chicken chowmein (street-style stir-fry)",
+      "indo-chinese"
+    ]
+  },
+  {
+    "recipe_id": "REC_23",
+    "recipe_name": "Vegetarian Korma (Navratan Style)",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "vegetarian",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Mixed vegetables and Adams paneer simmered in velvety cashew nut and yogurt curry base.",
+    "ingredients": [
+      {
+        "name": "Adams Paneer Cottage Cheese (250g)",
+        "quantity": "250 g",
+        "product_id": "PROD_084"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_058"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "National Whole Cashew Nuts (Kaju 250g)",
+        "quantity": "250 g",
+        "product_id": "PROD_154"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "desi salan",
+      "gravy",
+      "desi vegetarian",
+      "karahi",
+      "vegetarian korma (navratan style)",
+      "spicy",
+      "curry"
+    ]
+  },
+  {
+    "recipe_id": "REC_24",
+    "recipe_name": "Aloo Bhindi Masala (Crispy Okra with Potatoes)",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Crispy pan-fried ladyfingers tossed with potato wedges, onions, and dry mango spice.",
+    "ingredients": [
+      {
+        "name": "Fresh Tender Lady Finger (Bhindi)",
+        "quantity": "500 g",
+        "product_id": "PROD_062"
+      },
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "1 kg",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "vegetables",
+      "aloo bhindi masala (crispy okra with potatoes)",
+      "sabzi",
+      "fresh produce",
+      "desi vegetarian",
+      "tarkari"
+    ]
+  },
+  {
+    "recipe_id": "REC_25",
+    "recipe_name": "Smoked Baingan Bharta (Mashed Eggplant Curry)",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Fire-roasted whole eggplants peeled and sauteed with onions, green chilies, and fresh tomatoes.",
+    "ingredients": [
+      {
+        "name": "Fresh Eggplant / Brinjal (Baingan)",
+        "quantity": "1 kg",
+        "product_id": "PROD_063"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Sufi Mustard Cooking Oil (Sarson Ka Tel)",
+        "quantity": "1 L",
+        "product_id": "PROD_036"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "desi vegetarian",
+      "smoked baingan bharta (mashed eggplant curry)"
+    ]
+  },
+  {
+    "recipe_id": "REC_26",
+    "recipe_name": "Chicken Macaroni Bake",
+    "cuisine": "Comfort Fusion",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Bake Parlor elbow macaroni loaded with shredded chicken and topped with bubbly melted Adams cheddar slices.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Elbow Macaroni (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_145"
+      },
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "1 kg",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Adams Cheddar Cheese Slices (200g - 10 Slices)",
+        "quantity": "200 g",
+        "product_id": "PROD_082"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chicken macaroni bake",
+      "comfort fusion"
+    ]
+  },
+  {
+    "recipe_id": "REC_27",
+    "recipe_name": "Lauki Chana Dal (Bottle Gourd with Yellow Gram)",
+    "cuisine": "Desi Homestyle",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Mild, soothing lentil curry cooking yellow split chana dal with tender bottle gourd cubes.",
+    "ingredients": [
+      {
+        "name": "National Chana Dal (Split Bengal Gram)",
+        "quantity": "1 kg",
+        "product_id": "PROD_003"
+      },
+      {
+        "name": "Fresh Bottle Gourd (Gol Lauki / Kaddu)",
+        "quantity": "1 kg",
+        "product_id": "PROD_069"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 30,
+    "difficulty": "easy",
+    "course": "Main Course",
+    "keywords": [
+      "lauki chana dal (bottle gourd with yellow gram)",
+      "lentils",
+      "tadka",
+      "healthy",
+      "comfort food",
+      "desi homestyle"
+    ]
+  },
+  {
+    "recipe_id": "REC_28",
+    "recipe_name": "Kadhi Pakora (Yogurt Curry with Chickpea Fritters)",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "vegetarian",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 6,
+    "description": "Tangy yogurt and gram flour broth simmered for hours, served with crispy onion fritters.",
+    "ingredients": [
+      {
+        "name": "National Gram Flour (Besan)",
+        "quantity": "1 kg",
+        "product_id": "PROD_016"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "100 g",
+        "product_id": "PROD_111"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Evening Snack",
+    "keywords": [
+      "kadhi pakora (yogurt curry with chickpea fritters)",
+      "tea time",
+      "refreshment",
+      "desi traditional",
+      "appetizer",
+      "street food",
+      "snack"
+    ]
+  },
+  {
+    "recipe_id": "REC_29",
+    "recipe_name": "Matar Pulao (Fragrant Green Pea Pilaf)",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Mildly spiced basmati rice infused with sweet green peas and whole fragrant cloves.",
+    "ingredients": [
+      {
+        "name": "Falak Super Kernel Basmati Rice",
+        "quantity": "1 kg",
+        "product_id": "PROD_006"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_058"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "100 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 50,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chawal",
+      "matar pulao (fragrant green pea pilaf)",
+      "dum",
+      "desi traditional",
+      "fragrant",
+      "festive",
+      "rice"
+    ]
+  },
+  {
+    "recipe_id": "REC_30",
+    "recipe_name": "Creamy Vegetable White Sauce Pasta",
+    "cuisine": "Continental",
+    "dietary_tags": [
+      "vegetarian",
+      "halal"
+    ],
+    "servings": 4,
+    "description": "Bake Parlor penne pasta in rich bechamel white sauce with Olper's milk, Nurpur butter, and sweet capsicum.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Penne Rigate Pasta (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_159"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Nurpur Salted Butter (200g Block)",
+        "quantity": "200 g",
+        "product_id": "PROD_080"
+      },
+      {
+        "name": "Fresh Green Capsicum (Shimla Mirch)",
+        "quantity": "500 g",
+        "product_id": "PROD_061"
+      },
+      {
+        "name": "Bake Parlor Fine Flour (Maida)",
+        "quantity": "1 kg",
+        "product_id": "PROD_010"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "creamy vegetable white sauce pasta",
+      "continental"
+    ]
+  },
+  {
+    "recipe_id": "REC_31",
+    "recipe_name": "Healthy Desi Salad with Roasted Peanuts",
+    "cuisine": "Salad / Low-Calorie",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "servings": 2,
+    "description": "Refreshing chopped cucumber, onion, and tomato salad topped with crunchy roasted peanuts.",
+    "ingredients": [
+      {
+        "name": "Fresh Green Salad Cucumber (Kheera)",
+        "quantity": "1 kg",
+        "product_id": "PROD_064"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "National Shelled Raw Peanuts (500g)",
+        "quantity": "500 g",
+        "product_id": "PROD_153"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "250 g",
+        "product_id": "PROD_065"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "salad / low-calorie",
+      "healthy desi salad with roasted peanuts"
+    ]
+  },
+  {
+    "recipe_id": "REC_32",
+    "recipe_name": "Desi French Toast Breakfast",
+    "cuisine": "Quick Breakfast",
+    "dietary_tags": [
+      "non-vegetarian",
+      "halal"
+    ],
+    "servings": 2,
+    "description": "Dawn white bread slices dipped in sweet Olper's milk and egg custard, pan-fried in Nurpur butter.",
+    "ingredients": [
+      {
+        "name": "Dawn Plain White Bread Large",
+        "quantity": "1 loaf",
+        "product_id": "PROD_129"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "12 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "1 kg",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Nurpur Salted Butter (200g Block)",
+        "quantity": "200 g",
+        "product_id": "PROD_080"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "quick breakfast",
+      "desi french toast breakfast"
+    ]
+  },
+  {
+    "recipe_id": "REC_33",
+    "recipe_name": "Spiced Beef Kofta Curry",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "description": "Handmade beef meatballs poached in spiced onion and yogurt gravy.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "1 kg",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Shan Garam Masala Powder (100g)",
+        "quantity": "100 g",
+        "product_id": "PROD_114"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "spiced beef kofta curry",
+      "desi traditional"
+    ]
+  },
+  {
+    "recipe_id": "REC_34",
+    "recipe_name": "Sheer Khurma (Festive Vermicelli Milk Pudding)",
+    "cuisine": "Desi Dessert",
+    "dietary_tags": [
+      "vegetarian",
+      "halal"
+    ],
+    "servings": 6,
+    "description": "Fine Bake Parlor roasted vermicelli simmered in sweetened Olper's milk, garnished with golden almonds and raisins.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Roasted Vermicelli (Seviyan)",
+        "quantity": "200 g",
+        "product_id": "PROD_014"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "1 kg",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "National California Whole Almonds (Badam 250g)",
+        "quantity": "250 g",
+        "product_id": "PROD_155"
+      },
+      {
+        "name": "National Golden Raisins (Kishmish 250g)",
+        "quantity": "250 g",
+        "product_id": "PROD_156"
+      }
+    ],
+    "meal_type": "dessert",
+    "prep_time_mins": 35,
+    "difficulty": "easy",
+    "course": "Sweet Dessert",
+    "keywords": [
+      "sweet",
+      "eid",
+      "meetha",
+      "sheer khurma (festive vermicelli milk pudding)",
+      "dessert",
+      "celebration",
+      "desi dessert"
+    ]
+  },
+  {
+    "recipe_id": "REC_35",
+    "recipe_name": "Instant Masala Knorr Noodles",
+    "cuisine": "Comfort Snack",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 2,
+    "description": "Speedy 2-minute noodles tossed with stir-fried green peas, carrots, and savory seasoning.",
+    "ingredients": [
+      {
+        "name": "Knorr Chicken Noodles Family Pack (4s)",
+        "quantity": "4 packs",
+        "product_id": "PROD_147"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_058"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "1 L",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "instant masala knorr noodles",
+      "comfort snack"
+    ]
+  },
+  {
+    "recipe_id": "REC_36",
+    "recipe_name": "Haleem",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Beef, wheat and lentils simmered and blended into a thick Karachi-style stew; soak grains overnight and pressure-cook.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "600 g",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "Fauji Wheat Porridge / Dalia (500g)",
+        "quantity": "200 g",
+        "product_id": "PROD_140"
+      },
+      {
+        "name": "National Chana Dal (Split Bengal Gram)",
+        "quantity": "100 g",
+        "product_id": "PROD_003"
+      },
+      {
+        "name": "National Masoor Dal (Red Lentils)",
+        "quantity": "100 g",
+        "product_id": "PROD_001"
+      },
+      {
+        "name": "Mehran Mash Dal Washed (White Urad)",
+        "quantity": "50 g",
+        "product_id": "PROD_017"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "30 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Shan Haleem Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_228"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "60 ml",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "50 g",
+        "product_id": "PROD_065"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 90,
+    "difficulty": "advanced",
+    "course": "Main Course",
+    "keywords": [
+      "haleem",
+      "desi traditional",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_37",
+    "recipe_name": "Pressure Cooker Beef Shank Yakhni",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Beef shank pressure-cooked with onion, ginger and aromatic spices for a nourishing Pakistani winter broth.",
+    "ingredients": [
+      {
+        "name": "MeatOne Beef Shank",
+        "quantity": "1 kg",
+        "product_id": "PROD_281"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "30 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Shan Paya Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_229"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Nestle Pure Life Water",
+        "quantity": "1.5 L",
+        "product_id": "PROD_344"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 90,
+    "difficulty": "advanced",
+    "course": "Main Course",
+    "keywords": [
+      "pressure cooker beef shank yakhni",
+      "desi traditional",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_38",
+    "recipe_name": "Chicken Sajji",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Balochi-inspired oven-roasted chicken legs with lemon, salt and cumin, served alongside fragrant rice.",
+    "ingredients": [
+      {
+        "name": "MeatOne Chicken Drumsticks (Legs 1kg)",
+        "quantity": "1 kg",
+        "product_id": "PROD_103"
+      },
+      {
+        "name": "Falak Super Kernel Basmati Rice",
+        "quantity": "300 g",
+        "product_id": "PROD_006"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "100 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "10 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 90,
+    "difficulty": "medium",
+    "course": "BBQ",
+    "keywords": [
+      "chicken sajji",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_39",
+    "recipe_name": "Peshawari Chapli Kabab",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Flat beef patties with chopped tomatoes, onion and herbs, pan-fried for a Peshawar-style family meal.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "600 g",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "150 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "150 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "1 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "National Gram Flour (Besan)",
+        "quantity": "40 g",
+        "product_id": "PROD_016"
+      },
+      {
+        "name": "Shan Chapli Kabab Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_224"
+      },
+      {
+        "name": "Fresh Green Coriander (Hara Dhaniya)",
+        "quantity": "20 g",
+        "product_id": "PROD_056"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "60 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "medium",
+    "course": "BBQ",
+    "keywords": [
+      "peshawari chapli kabab",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_40",
+    "recipe_name": "Beef Seekh Kabab",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Ground beef skewers seasoned with onion, herbs and warming spices, grilled until cooked through.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "600 g",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "20 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Shan Seekh Kabab Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_225"
+      },
+      {
+        "name": "Fresh Green Coriander (Hara Dhaniya)",
+        "quantity": "20 g",
+        "product_id": "PROD_056"
+      },
+      {
+        "name": "Spicy Green Chilies (Hari Mirch)",
+        "quantity": "10 g",
+        "product_id": "PROD_055"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "medium",
+    "course": "BBQ",
+    "keywords": [
+      "beef seekh kabab",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_41",
+    "recipe_name": "Chicken Tikka Boti",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Chicken breast pieces marinated in yogurt, lemon and tikka seasoning, then grilled; allow extra marinating time.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "700 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "150 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Shan Chicken Tikka Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_226"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "50 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "20 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "medium",
+    "course": "BBQ",
+    "keywords": [
+      "chicken tikka boti",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_42",
+    "recipe_name": "Chicken Malai Boti",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Tender boneless chicken with cream, yogurt and white pepper, grilled after a separate refrigerated marinating period.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "700 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Olper's Dairy Cream (Tetra Pak 200ml)",
+        "quantity": "100 ml",
+        "product_id": "PROD_085"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "100 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Shan White Pepper Powder",
+        "quantity": "3 g",
+        "product_id": "PROD_238"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "20 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "20 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "medium",
+    "course": "BBQ",
+    "keywords": [
+      "chicken malai boti",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_43",
+    "recipe_name": "Reshmi Kabab",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Soft chicken mince skewers enriched with cream and fragrant spices, cooked gently until the centres are done.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Chicken Mince (Qeema 1kg)",
+        "quantity": "600 g",
+        "product_id": "PROD_096"
+      },
+      {
+        "name": "Olper's Dairy Cream (Tetra Pak 200ml)",
+        "quantity": "80 ml",
+        "product_id": "PROD_085"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "20 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Shan Garam Masala Powder (100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_114"
+      },
+      {
+        "name": "Fresh Green Coriander (Hara Dhaniya)",
+        "quantity": "15 g",
+        "product_id": "PROD_056"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "medium",
+    "course": "BBQ",
+    "keywords": [
+      "reshmi kabab",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_44",
+    "recipe_name": "Handi Gosht",
+    "cuisine": "Desi Royal",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Boneless beef simmered in an onion and tomato gravy, finished with yogurt and cream for a rich handi.",
+    "ingredients": [
+      {
+        "name": "MeatOne Boneless Beef Boti Cubes (1kg)",
+        "quantity": "700 g",
+        "product_id": "PROD_105"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "250 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "150 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Olper's Dairy Cream (Tetra Pak 200ml)",
+        "quantity": "80 ml",
+        "product_id": "PROD_085"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "25 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Shan Garam Masala Powder (100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_114"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "5 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "50 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 70,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "handi gosht",
+      "desi royal",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_45",
+    "recipe_name": "Mutton Karahi Gosht",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Bone-in goat meat cooked with tomatoes, ginger and green chillies in a concentrated Pakistani karahi gravy.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Mutton Bone-in (Goat 1kg)",
+        "quantity": "800 g",
+        "product_id": "PROD_099"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "500 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Juicy Ginger Root (Adrak)",
+        "quantity": "30 g",
+        "product_id": "PROD_053"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "20 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Spicy Green Chilies (Hari Mirch)",
+        "quantity": "15 g",
+        "product_id": "PROD_055"
+      },
+      {
+        "name": "National Karahi Gosht Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_232"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "60 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 80,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "mutton karahi gosht",
+      "desi traditional",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_46",
+    "recipe_name": "Chicken Qorma",
+    "cuisine": "Desi Royal",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Chicken cooked with browned onions and whisked yogurt for a fragrant, rich wedding-style qorma.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Chicken Curry Cut (1kg)",
+        "quantity": "800 g",
+        "product_id": "PROD_094"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "250 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "250 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Shan Korma Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_227"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "25 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "60 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 60,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chicken qorma",
+      "desi royal",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_47",
+    "recipe_name": "Aloo Gosht",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Beef and potato curry with a thin onion and tomato gravy, served with roti or steamed rice.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Beef Bone-in Stew Cut (1kg)",
+        "quantity": "600 g",
+        "product_id": "PROD_098"
+      },
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "500 g",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "25 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "5 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Coriander Powder (Dhaniya 100g)",
+        "quantity": "8 g",
+        "product_id": "PROD_113"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "50 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 75,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "aloo gosht",
+      "desi traditional",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_48",
+    "recipe_name": "Daal Chana Tarka",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Soaked split chickpeas simmered until tender and finished with a cumin, garlic and tomato tempering.",
+    "ingredients": [
+      {
+        "name": "National Chana Dal (Split Bengal Gram)",
+        "quantity": "300 g",
+        "product_id": "PROD_003"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "15 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "4 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 55,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "daal chana tarka",
+      "desi vegetarian",
+      "pakistani home cooking",
+      "vegetarian main / side",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_49",
+    "recipe_name": "Mix Daal",
+    "cuisine": "Vegetarian High-Protein",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "A comforting blend of washed lentils with garlic, cumin and chilli; soak chana dal before cooking.",
+    "ingredients": [
+      {
+        "name": "National Masoor Dal (Red Lentils)",
+        "quantity": "100 g",
+        "product_id": "PROD_001"
+      },
+      {
+        "name": "Mehran Moong Dal Washed (Yellow Lentils)",
+        "quantity": "100 g",
+        "product_id": "PROD_002"
+      },
+      {
+        "name": "National Chana Dal (Split Bengal Gram)",
+        "quantity": "100 g",
+        "product_id": "PROD_003"
+      },
+      {
+        "name": "Mehran Mash Dal Washed (White Urad)",
+        "quantity": "100 g",
+        "product_id": "PROD_017"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "20 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "easy",
+    "course": "Main Course",
+    "keywords": [
+      "mix daal",
+      "vegetarian high-protein",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_50",
+    "recipe_name": "Bhindi Masala",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Okra sauteed with onion and tomatoes until tender and lightly spiced, keeping the vegetable pieces intact.",
+    "ingredients": [
+      {
+        "name": "Fresh Tender Lady Finger (Bhindi)",
+        "quantity": "600 g",
+        "product_id": "PROD_062"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "4 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Coriander Powder (Dhaniya 100g)",
+        "quantity": "6 g",
+        "product_id": "PROD_113"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 35,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "bhindi masala",
+      "desi vegetarian",
+      "pakistani home cooking",
+      "vegetarian main / side",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_51",
+    "recipe_name": "Karela Gosht",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Bitter gourd cooked with beef and onions in a robust masala; salt and rinse the gourd before cooking.",
+    "ingredients": [
+      {
+        "name": "Fresh Bitter Gourd (Karela)",
+        "quantity": "500 g",
+        "product_id": "PROD_067"
+      },
+      {
+        "name": "MeatOne Boneless Beef Boti Cubes (1kg)",
+        "quantity": "600 g",
+        "product_id": "PROD_105"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "250 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "20 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "5 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "6 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "50 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 75,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "karela gosht",
+      "desi traditional",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_52",
+    "recipe_name": "Aloo Gobi",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Potatoes and cauliflower cooked with cumin, turmeric and tomatoes for a familiar Punjabi vegetable dish.",
+    "ingredients": [
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "400 g",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Cauliflower Head (Phool Gobi)",
+        "quantity": "600 g",
+        "product_id": "PROD_060"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "4 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "aloo gobi",
+      "desi vegetarian",
+      "pakistani home cooking",
+      "vegetarian main / side",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_53",
+    "recipe_name": "Aloo Keema",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Beef mince and potato cubes simmered in onion and tomato masala, finished with fresh coriander.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "500 g",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "400 g",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "20 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "5 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Fresh Green Coriander (Hara Dhaniya)",
+        "quantity": "20 g",
+        "product_id": "PROD_056"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "easy",
+    "course": "Main Course",
+    "keywords": [
+      "aloo keema",
+      "desi traditional",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_54",
+    "recipe_name": "Rajma Chawal",
+    "cuisine": "Vegetarian High-Protein",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Red kidney beans pressure-cooked after overnight soaking and a vigorous initial boil, served with basmati rice.",
+    "ingredients": [
+      {
+        "name": "National Red Kidney Beans (Lal Lobia)",
+        "quantity": "300 g",
+        "product_id": "PROD_023"
+      },
+      {
+        "name": "Falak Super Kernel Basmati Rice",
+        "quantity": "300 g",
+        "product_id": "PROD_006"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "250 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "20 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Shan Garam Masala Powder (100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_114"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "4 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 60,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "rajma chawal",
+      "vegetarian high-protein",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_55",
+    "recipe_name": "Halwa Puri",
+    "cuisine": "Desi Breakfast",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Weekend breakfast of semolina halwa and small fried puris; serve with a separately prepared chickpea curry if desired.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Semolina (Sooji)",
+        "quantity": "200 g",
+        "product_id": "PROD_015"
+      },
+      {
+        "name": "Bake Parlor Fine Flour (Maida)",
+        "quantity": "400 g",
+        "product_id": "PROD_010"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "150 g",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Dalda Banaspati Ghee with VTF (1 Kg Pouch)",
+        "quantity": "60 g",
+        "product_id": "PROD_033"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "200 ml",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Shan Whole Green Cardamom (Choti Elaichi 50g)",
+        "quantity": "3 g",
+        "product_id": "PROD_121"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "3 g",
+        "product_id": "PROD_109"
+      }
+    ],
+    "meal_type": "breakfast",
+    "prep_time_mins": 60,
+    "difficulty": "medium",
+    "course": "Breakfast",
+    "keywords": [
+      "halwa puri",
+      "desi breakfast",
+      "pakistani home cooking",
+      "breakfast",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_56",
+    "recipe_name": "Nashta Platter with Lassi",
+    "cuisine": "Desi Breakfast",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Homemade parathas, onion omelettes and plain yogurt lassi make a filling Pakistani breakfast for four.",
+    "ingredients": [
+      {
+        "name": "Sunridge Chakki Whole Wheat Atta",
+        "quantity": "400 g",
+        "product_id": "PROD_008"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "4 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Spicy Green Chilies (Hari Mirch)",
+        "quantity": "10 g",
+        "product_id": "PROD_055"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "250 ml",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "60 ml",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      }
+    ],
+    "meal_type": "breakfast",
+    "prep_time_mins": 45,
+    "difficulty": "medium",
+    "course": "Breakfast",
+    "keywords": [
+      "nashta platter with lassi",
+      "desi breakfast",
+      "pakistani home cooking",
+      "breakfast",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_57",
+    "recipe_name": "Chanay with Puri",
+    "cuisine": "Desi Breakfast",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Pressure-cooked chickpeas with onion masala and freshly fried puris; soak the chickpeas overnight before starting.",
+    "ingredients": [
+      {
+        "name": "Mehran White Chickpeas (Kabuli Chana)",
+        "quantity": "300 g",
+        "product_id": "PROD_004"
+      },
+      {
+        "name": "Bake Parlor Fine Flour (Maida)",
+        "quantity": "400 g",
+        "product_id": "PROD_010"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "150 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "Shan Garam Masala Powder (100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_114"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "4 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "200 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "breakfast",
+    "prep_time_mins": 60,
+    "difficulty": "medium",
+    "course": "Breakfast",
+    "keywords": [
+      "chanay with puri",
+      "desi breakfast",
+      "pakistani home cooking",
+      "breakfast",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_58",
+    "recipe_name": "Gol Gappay Filling",
+    "cuisine": "Desi Snack",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Potato and chickpea filling with tangy lemon dressing, intended for separately supplied crisp gol gappa shells.",
+    "ingredients": [
+      {
+        "name": "National Red Kidney Beans Canned (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_160"
+      },
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "300 g",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "100 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Fresh Mint Leaves (Podina)",
+        "quantity": "20 g",
+        "product_id": "PROD_066"
+      },
+      {
+        "name": "Shan Chat Masala (100g Carton)",
+        "quantity": "10 g",
+        "product_id": "PROD_118"
+      },
+      {
+        "name": "Fresh Green Coriander (Hara Dhaniya)",
+        "quantity": "20 g",
+        "product_id": "PROD_056"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 30,
+    "difficulty": "easy",
+    "course": "Appetizer",
+    "keywords": [
+      "gol gappay filling",
+      "desi snack",
+      "pakistani home cooking",
+      "appetizer",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_59",
+    "recipe_name": "Dahi Bhallay",
+    "cuisine": "Desi Snack",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Soaked lentils blended into fritters, fried and softened in water, then topped with yogurt and chaat seasoning.",
+    "ingredients": [
+      {
+        "name": "Mehran Mash Dal Washed (White Urad)",
+        "quantity": "200 g",
+        "product_id": "PROD_017"
+      },
+      {
+        "name": "Mehran Moong Dal Washed (Yellow Lentils)",
+        "quantity": "100 g",
+        "product_id": "PROD_002"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "600 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "Shan Chat Masala (100g Carton)",
+        "quantity": "10 g",
+        "product_id": "PROD_118"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "4 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "150 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 60,
+    "difficulty": "medium",
+    "course": "Evening Snack",
+    "keywords": [
+      "dahi bhallay",
+      "desi snack",
+      "pakistani home cooking",
+      "evening snack",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_60",
+    "recipe_name": "Aloo Samosa",
+    "cuisine": "Desi Snack",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Hand-folded wheat pastry filled with spiced potatoes and peas, fried until golden for an evening snack.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Fine Flour (Maida)",
+        "quantity": "400 g",
+        "product_id": "PROD_010"
+      },
+      {
+        "name": "Fresh Farm Potatoes (Aloo)",
+        "quantity": "600 g",
+        "product_id": "PROD_050"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "quantity": "150 g",
+        "product_id": "PROD_058"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "4 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Coriander Powder (Dhaniya 100g)",
+        "quantity": "6 g",
+        "product_id": "PROD_113"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "200 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 70,
+    "difficulty": "medium",
+    "course": "Evening Snack",
+    "keywords": [
+      "aloo samosa",
+      "desi snack",
+      "pakistani home cooking",
+      "evening snack",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_61",
+    "recipe_name": "Chicken Roll Paratha",
+    "cuisine": "Desi Quick Meals",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Spiced chicken strips wrapped in pan-cooked parathas with onions and a cool yogurt mint sauce.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "600 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Dawn Frozen Plain Paratha",
+        "quantity": "4 pcs",
+        "product_id": "PROD_327"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "150 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "150 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Fresh Mint Leaves (Podina)",
+        "quantity": "20 g",
+        "product_id": "PROD_066"
+      },
+      {
+        "name": "Shan Chicken Tikka Mix",
+        "quantity": "25 g",
+        "product_id": "PROD_226"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "chicken roll paratha",
+      "desi quick meals",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_62",
+    "recipe_name": "Beef Bun Kabab",
+    "cuisine": "Desi Snack",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Beef and soaked chana dal patties pan-fried with egg and tucked into buns with onion and chutney.",
+    "ingredients": [
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "400 g",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "National Chana Dal (Split Bengal Gram)",
+        "quantity": "100 g",
+        "product_id": "PROD_003"
+      },
+      {
+        "name": "Dawn Burger Buns (4 Pieces Pack)",
+        "quantity": "4 pcs",
+        "product_id": "PROD_137"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "2 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "150 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "15 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Shan Garam Masala Powder (100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_114"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Fresh Mint Leaves (Podina)",
+        "quantity": "20 g",
+        "product_id": "PROD_066"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 60,
+    "difficulty": "medium",
+    "course": "Evening Snack",
+    "keywords": [
+      "beef bun kabab",
+      "desi snack",
+      "pakistani home cooking",
+      "evening snack",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_63",
+    "recipe_name": "Gajar Ka Halwa",
+    "cuisine": "Desi Dessert",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Grated red carrots slowly reduced with milk, sugar and ghee for a warming winter dessert.",
+    "ingredients": [
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "1 kg",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "150 g",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Nurpur Pure Desi Ghee (Tin 1kg)",
+        "quantity": "60 g",
+        "product_id": "PROD_034"
+      },
+      {
+        "name": "Shan Whole Green Cardamom (Choti Elaichi 50g)",
+        "quantity": "3 g",
+        "product_id": "PROD_121"
+      },
+      {
+        "name": "National California Whole Almonds (Badam 250g)",
+        "quantity": "30 g",
+        "product_id": "PROD_155"
+      }
+    ],
+    "meal_type": "dessert",
+    "prep_time_mins": 75,
+    "difficulty": "medium",
+    "course": "Sweet Dessert",
+    "keywords": [
+      "gajar ka halwa",
+      "desi dessert",
+      "pakistani home cooking",
+      "sweet dessert",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_64",
+    "recipe_name": "Gulab Jamun",
+    "cuisine": "Desi Dessert",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Milk-powder dumplings fried gently and soaked in warm cardamom sugar syrup for a festive family dessert.",
+    "ingredients": [
+      {
+        "name": "Nestle Bunyad Iron Fortified Milk (260g)",
+        "quantity": "150 g",
+        "product_id": "PROD_090"
+      },
+      {
+        "name": "Bake Parlor Fine Flour (Maida)",
+        "quantity": "40 g",
+        "product_id": "PROD_010"
+      },
+      {
+        "name": "Rossmoor Double Action Baking Powder (100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_158"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "80 ml",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Nurpur Salted Butter (200g Block)",
+        "quantity": "20 g",
+        "product_id": "PROD_080"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "300 g",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Shan Whole Green Cardamom (Choti Elaichi 50g)",
+        "quantity": "3 g",
+        "product_id": "PROD_121"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "250 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "dessert",
+    "prep_time_mins": 60,
+    "difficulty": "advanced",
+    "course": "Sweet Dessert",
+    "keywords": [
+      "gulab jamun",
+      "desi dessert",
+      "pakistani home cooking",
+      "sweet dessert",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_65",
+    "recipe_name": "Chawal Ki Kheer",
+    "cuisine": "Desi Dessert",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Rice simmered in milk until creamy, sweetened lightly and finished with cardamom and chopped almonds.",
+    "ingredients": [
+      {
+        "name": "Falak Super Kernel Basmati Rice",
+        "quantity": "100 g",
+        "product_id": "PROD_006"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1.5 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "120 g",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Shan Whole Green Cardamom (Choti Elaichi 50g)",
+        "quantity": "3 g",
+        "product_id": "PROD_121"
+      },
+      {
+        "name": "National California Whole Almonds (Badam 250g)",
+        "quantity": "30 g",
+        "product_id": "PROD_155"
+      }
+    ],
+    "meal_type": "dessert",
+    "prep_time_mins": 65,
+    "difficulty": "easy",
+    "course": "Sweet Dessert",
+    "keywords": [
+      "chawal ki kheer",
+      "desi dessert",
+      "pakistani home cooking",
+      "sweet dessert",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_66",
+    "recipe_name": "Lab-e-Shireen",
+    "cuisine": "Desi Dessert",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "A simplified chilled custard with vermicelli, banana and apple; allow additional chilling time before serving.",
+    "ingredients": [
+      {
+        "name": "Rafhan Vanilla Custard Powder",
+        "quantity": "50 g",
+        "product_id": "PROD_256"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Bake Parlor Roasted Vermicelli (Seviyan)",
+        "quantity": "80 g",
+        "product_id": "PROD_014"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "100 g",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Fresh Bananas",
+        "quantity": "2 pcs",
+        "product_id": "PROD_291"
+      },
+      {
+        "name": "Kashmiri Red Apples",
+        "quantity": "200 g",
+        "product_id": "PROD_294"
+      },
+      {
+        "name": "Olper's Dairy Cream (Tetra Pak 200ml)",
+        "quantity": "100 ml",
+        "product_id": "PROD_085"
+      }
+    ],
+    "meal_type": "dessert",
+    "prep_time_mins": 45,
+    "difficulty": "medium",
+    "course": "Sweet Dessert",
+    "keywords": [
+      "lab-e-shireen",
+      "desi dessert",
+      "pakistani home cooking",
+      "sweet dessert",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_67",
+    "recipe_name": "Firni",
+    "cuisine": "Desi Dessert",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Finely ground rice thickens sweetened milk into a smooth pudding, served chilled in small bowls.",
+    "ingredients": [
+      {
+        "name": "Sunridge Rice Flour (Chawal Ka Atta)",
+        "quantity": "70 g",
+        "product_id": "PROD_028"
+      },
+      {
+        "name": "Olper's Full Cream Milk (Tetra Pak 1L)",
+        "quantity": "1 L",
+        "product_id": "PROD_074"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "100 g",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Shan Whole Green Cardamom (Choti Elaichi 50g)",
+        "quantity": "3 g",
+        "product_id": "PROD_121"
+      },
+      {
+        "name": "National California Whole Almonds (Badam 250g)",
+        "quantity": "20 g",
+        "product_id": "PROD_155"
+      }
+    ],
+    "meal_type": "dessert",
+    "prep_time_mins": 45,
+    "difficulty": "easy",
+    "course": "Sweet Dessert",
+    "keywords": [
+      "firni",
+      "desi dessert",
+      "pakistani home cooking",
+      "sweet dessert",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_68",
+    "recipe_name": "Jalebi",
+    "cuisine": "Desi Dessert",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Quick yeast-raised flour spirals fried crisp and dipped in sugar syrup; allow separate resting time for the batter.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Fine Flour (Maida)",
+        "quantity": "250 g",
+        "product_id": "PROD_010"
+      },
+      {
+        "name": "Rafhan Corn Flour (Pure Maize Starch)",
+        "quantity": "30 g",
+        "product_id": "PROD_027"
+      },
+      {
+        "name": "Rossmoor Instant Dry Yeast Sachet (50g)",
+        "quantity": "4 g",
+        "product_id": "PROD_157"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "60 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Fauji Refined White Sugar (1kg Bag)",
+        "quantity": "300 g",
+        "product_id": "PROD_135"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "20 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "250 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "dessert",
+    "prep_time_mins": 60,
+    "difficulty": "advanced",
+    "course": "Sweet Dessert",
+    "keywords": [
+      "jalebi",
+      "desi dessert",
+      "pakistani home cooking",
+      "sweet dessert",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_69",
+    "recipe_name": "Chicken Alfredo Pasta",
+    "cuisine": "Italian Fusion",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Chicken and penne coated in a cream, butter and cheese sauce adapted for Pakistani home kitchens.",
+    "ingredients": [
+      {
+        "name": "Bake Parlor Penne Rigate Pasta (400g)",
+        "quantity": "400 g",
+        "product_id": "PROD_159"
+      },
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "400 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Olper's Dairy Cream (Tetra Pak 200ml)",
+        "quantity": "200 ml",
+        "product_id": "PROD_085"
+      },
+      {
+        "name": "Nurpur Salted Butter (200g Block)",
+        "quantity": "30 g",
+        "product_id": "PROD_080"
+      },
+      {
+        "name": "Adams Cheddar Cheese Slices (200g - 10 Slices)",
+        "quantity": "100 g",
+        "product_id": "PROD_082"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "15 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "National Black Pepper Powder (Kali Mirch 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_119"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "easy",
+    "course": "Main Course",
+    "keywords": [
+      "chicken alfredo pasta",
+      "italian fusion",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_70",
+    "recipe_name": "Grilled Chicken Sandwich",
+    "cuisine": "Continental Breakfast",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Grilled chicken strips layered in toasted bread with salad leaves and mayonnaise for a substantial breakfast.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "400 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Dawn Plain White Bread Large",
+        "quantity": "8 pcs",
+        "product_id": "PROD_129"
+      },
+      {
+        "name": "Fresh Iceberg Lettuce",
+        "quantity": "100 g",
+        "product_id": "PROD_200"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "150 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Young's Real Mayonnaise Bottle (500ml)",
+        "quantity": "80 ml",
+        "product_id": "PROD_151"
+      },
+      {
+        "name": "National Black Pepper Powder (Kali Mirch 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_119"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "4 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "20 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "breakfast",
+    "prep_time_mins": 30,
+    "difficulty": "easy",
+    "course": "Breakfast",
+    "keywords": [
+      "grilled chicken sandwich",
+      "continental breakfast",
+      "pakistani home cooking",
+      "breakfast",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_71",
+    "recipe_name": "Chicken Club Sandwich",
+    "cuisine": "Desi Quick Meals",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Triple-layer sandwiches filled with chicken, egg, tomato and mayonnaise, cut into triangles for family sharing.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "350 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Dawn Plain White Bread Large",
+        "quantity": "12 pcs",
+        "product_id": "PROD_129"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "4 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "150 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Iceberg Lettuce",
+        "quantity": "100 g",
+        "product_id": "PROD_200"
+      },
+      {
+        "name": "Young's Real Mayonnaise Bottle (500ml)",
+        "quantity": "100 ml",
+        "product_id": "PROD_151"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "4 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "National Black Pepper Powder (Kali Mirch 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_119"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "20 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 35,
+    "difficulty": "easy",
+    "course": "Main Course",
+    "keywords": [
+      "chicken club sandwich",
+      "desi quick meals",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_72",
+    "recipe_name": "Chicken Fried Rice",
+    "cuisine": "Chinese Fusion",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Cooked and promptly chilled rice stir-fried with chicken, egg and finely chopped vegetables; reheat thoroughly.",
+    "ingredients": [
+      {
+        "name": "Falak Super Kernel Basmati Rice",
+        "quantity": "350 g",
+        "product_id": "PROD_006"
+      },
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "350 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "2 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "150 g",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "quantity": "100 g",
+        "product_id": "PROD_058"
+      },
+      {
+        "name": "Fresh Spring Onions",
+        "quantity": "80 g",
+        "product_id": "PROD_195"
+      },
+      {
+        "name": "Shangrila Soy Sauce Bottle (300ml)",
+        "quantity": "30 ml",
+        "product_id": "PROD_127"
+      },
+      {
+        "name": "National Black Pepper Powder (Kali Mirch 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_119"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "easy",
+    "course": "Main Course",
+    "keywords": [
+      "chicken fried rice",
+      "chinese fusion",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_73",
+    "recipe_name": "Vegetable Stir Fry",
+    "cuisine": "Chinese Fusion",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Crunchy cabbage, carrots, peppers and broccoli tossed quickly with garlic and soy sauce in a hot pan.",
+    "ingredients": [
+      {
+        "name": "Fresh Green Cabbage (Band Gobi)",
+        "quantity": "300 g",
+        "product_id": "PROD_059"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "200 g",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Fresh Green Capsicum (Shimla Mirch)",
+        "quantity": "200 g",
+        "product_id": "PROD_061"
+      },
+      {
+        "name": "Fresh Broccoli",
+        "quantity": "200 g",
+        "product_id": "PROD_198"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "15 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Shangrila Soy Sauce Bottle (300ml)",
+        "quantity": "30 ml",
+        "product_id": "PROD_127"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 25,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "vegetable stir fry",
+      "chinese fusion",
+      "pakistani home cooking",
+      "vegetarian main / side",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_74",
+    "recipe_name": "Fish Tikka",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Firm fish pieces coated in yogurt and tikka spices, then grilled gently; allow extra refrigerated marinating time.",
+    "ingredients": [
+      {
+        "name": "SeaFresh White Fish Fillet (Surmai / Rahoo 1kg)",
+        "quantity": "700 g",
+        "product_id": "PROD_100"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "100 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Shan Chicken Tikka Mix",
+        "quantity": "20 g",
+        "product_id": "PROD_226"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "50 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "15 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 35,
+    "difficulty": "easy",
+    "course": "BBQ",
+    "keywords": [
+      "fish tikka",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_75",
+    "recipe_name": "Mixed BBQ Platter",
+    "cuisine": "BBQ & Grill",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "A sharing platter of chicken tikka pieces and beef seekh kababs with onion, lemon and yogurt dip.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "500 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "MeatOne Prime Veal Beef Mince (Qeema 1kg)",
+        "quantity": "500 g",
+        "product_id": "PROD_097"
+      },
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "250 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Shan Chicken Tikka Mix",
+        "quantity": "20 g",
+        "product_id": "PROD_226"
+      },
+      {
+        "name": "Shan Seekh Kabab Mix",
+        "quantity": "20 g",
+        "product_id": "PROD_225"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "25 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "100 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Fresh Mint Leaves (Podina)",
+        "quantity": "20 g",
+        "product_id": "PROD_066"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "50 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 75,
+    "difficulty": "advanced",
+    "course": "BBQ",
+    "keywords": [
+      "mixed bbq platter",
+      "bbq & grill",
+      "pakistani home cooking",
+      "bbq",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_76",
+    "recipe_name": "Chicken Corn Soup",
+    "cuisine": "Chinese Fusion",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Chicken broth with sweet corn, egg ribbons and a little cornflour, served steaming for cool Pakistani evenings.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "300 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Mon Salwa Sweet Corn",
+        "quantity": "250 g",
+        "product_id": "PROD_331"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "2 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Rafhan Corn Flour (Pure Maize Starch)",
+        "quantity": "30 g",
+        "product_id": "PROD_027"
+      },
+      {
+        "name": "National Black Pepper Powder (Kali Mirch 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_119"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "10 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Nestle Pure Life Water",
+        "quantity": "1.5 L",
+        "product_id": "PROD_344"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "easy",
+    "course": "Soup",
+    "keywords": [
+      "chicken corn soup",
+      "chinese fusion",
+      "pakistani home cooking",
+      "soup",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_77",
+    "recipe_name": "Hot and Sour Soup",
+    "cuisine": "Chinese Fusion",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Chicken, cabbage and carrots simmered in a peppery broth sharpened with vinegar and chilli sauce.",
+    "ingredients": [
+      {
+        "name": "MeatOne Fresh Boneless Chicken Breast Fillet",
+        "quantity": "300 g",
+        "product_id": "PROD_095"
+      },
+      {
+        "name": "Fresh Green Cabbage (Band Gobi)",
+        "quantity": "150 g",
+        "product_id": "PROD_059"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "100 g",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Sb Farm Fresh Eggs (12 Pieces Dozen)",
+        "quantity": "1 pcs",
+        "product_id": "PROD_078"
+      },
+      {
+        "name": "Shangrila Soy Sauce Bottle (300ml)",
+        "quantity": "30 ml",
+        "product_id": "PROD_127"
+      },
+      {
+        "name": "Mitchell's White Synthetic Vinegar (800ml)",
+        "quantity": "30 ml",
+        "product_id": "PROD_126"
+      },
+      {
+        "name": "Shangrila Chilli Sauce Bottle (300ml)",
+        "quantity": "30 ml",
+        "product_id": "PROD_128"
+      },
+      {
+        "name": "Rafhan Corn Flour (Pure Maize Starch)",
+        "quantity": "25 g",
+        "product_id": "PROD_027"
+      },
+      {
+        "name": "National Black Pepper Powder (Kali Mirch 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_119"
+      },
+      {
+        "name": "Nestle Pure Life Water",
+        "quantity": "1.5 L",
+        "product_id": "PROD_344"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 45,
+    "difficulty": "easy",
+    "course": "Soup",
+    "keywords": [
+      "hot and sour soup",
+      "chinese fusion",
+      "pakistani home cooking",
+      "soup",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_78",
+    "recipe_name": "Tomato Soup",
+    "cuisine": "Comfort Snack",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Ripe tomatoes simmered with onion and garlic, then blended and finished with a little cream.",
+    "ingredients": [
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "800 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "150 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "15 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Olper's Dairy Cream (Tetra Pak 200ml)",
+        "quantity": "80 ml",
+        "product_id": "PROD_085"
+      },
+      {
+        "name": "Nurpur Salted Butter (200g Block)",
+        "quantity": "20 g",
+        "product_id": "PROD_080"
+      },
+      {
+        "name": "National Black Pepper Powder (Kali Mirch 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_119"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Nestle Pure Life Water",
+        "quantity": "500 ml",
+        "product_id": "PROD_344"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 35,
+    "difficulty": "easy",
+    "course": "Soup",
+    "keywords": [
+      "tomato soup",
+      "comfort snack",
+      "pakistani home cooking",
+      "soup",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_79",
+    "recipe_name": "Masoor Lentil Soup",
+    "cuisine": "Vegetarian High-Protein",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Red lentils and carrots simmered with cumin, blended lightly and finished with lemon for a comforting soup.",
+    "ingredients": [
+      {
+        "name": "National Masoor Dal (Red Lentils)",
+        "quantity": "250 g",
+        "product_id": "PROD_001"
+      },
+      {
+        "name": "Fresh Sweet Red Carrots (Gajar)",
+        "quantity": "200 g",
+        "product_id": "PROD_057"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "150 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "15 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "5 g",
+        "product_id": "PROD_112"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "50 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "25 ml",
+        "product_id": "PROD_031"
+      },
+      {
+        "name": "Nestle Pure Life Water",
+        "quantity": "1.5 L",
+        "product_id": "PROD_344"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 40,
+    "difficulty": "easy",
+    "course": "Soup",
+    "keywords": [
+      "masoor lentil soup",
+      "vegetarian high-protein",
+      "pakistani home cooking",
+      "soup",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_80",
+    "recipe_name": "Seasonal Fruit Chaat",
+    "cuisine": "Desi Snack",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Banana, apple, guava and grapes tossed with lemon and a little chaat masala just before serving.",
+    "ingredients": [
+      {
+        "name": "Fresh Bananas",
+        "quantity": "2 pcs",
+        "product_id": "PROD_291"
+      },
+      {
+        "name": "Kashmiri Red Apples",
+        "quantity": "250 g",
+        "product_id": "PROD_294"
+      },
+      {
+        "name": "Fresh Guava",
+        "quantity": "250 g",
+        "product_id": "PROD_297"
+      },
+      {
+        "name": "Green Seedless Grapes",
+        "quantity": "200 g",
+        "product_id": "PROD_299"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "40 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Shan Chat Masala (100g Carton)",
+        "quantity": "5 g",
+        "product_id": "PROD_118"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 15,
+    "difficulty": "easy",
+    "course": "Evening Snack",
+    "keywords": [
+      "seasonal fruit chaat",
+      "desi snack",
+      "pakistani home cooking",
+      "evening snack",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_81",
+    "recipe_name": "Plain Salted Lassi",
+    "cuisine": "Desi Breakfast",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Plain yogurt blended with chilled water, a pinch of salt and roasted cumin for a refreshing breakfast drink.",
+    "ingredients": [
+      {
+        "name": "Nestle Plain Sweet & Tasty Yogurt (Dahi 400g)",
+        "quantity": "600 g",
+        "product_id": "PROD_077"
+      },
+      {
+        "name": "Nestle Pure Life Water",
+        "quantity": "400 ml",
+        "product_id": "PROD_344"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "2 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Shan Cumin Seeds Whole (Zeera 100g)",
+        "quantity": "2 g",
+        "product_id": "PROD_112"
+      }
+    ],
+    "meal_type": "breakfast",
+    "prep_time_mins": 10,
+    "difficulty": "easy",
+    "course": "Breakfast",
+    "keywords": [
+      "plain salted lassi",
+      "desi breakfast",
+      "pakistani home cooking",
+      "breakfast",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_82",
+    "recipe_name": "Sarson Ka Saag",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Mustard greens and spinach simmered, mashed and finished with garlic and a small spoon of ghee.",
+    "ingredients": [
+      {
+        "name": "Fresh Mustard Greens",
+        "quantity": "700 g",
+        "product_id": "PROD_192"
+      },
+      {
+        "name": "Fresh Green Spinach Bunch (Palak)",
+        "quantity": "300 g",
+        "product_id": "PROD_054"
+      },
+      {
+        "name": "Fresh Peeled Desi Garlic (Lehsan)",
+        "quantity": "25 g",
+        "product_id": "PROD_052"
+      },
+      {
+        "name": "Fresh Juicy Ginger Root (Adrak)",
+        "quantity": "20 g",
+        "product_id": "PROD_053"
+      },
+      {
+        "name": "Spicy Green Chilies (Hari Mirch)",
+        "quantity": "10 g",
+        "product_id": "PROD_055"
+      },
+      {
+        "name": "Bake Parlor Fine Flour (Maida)",
+        "quantity": "20 g",
+        "product_id": "PROD_010"
+      },
+      {
+        "name": "Nurpur Pure Desi Ghee (Tin 1kg)",
+        "quantity": "40 g",
+        "product_id": "PROD_034"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 70,
+    "difficulty": "medium",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "sarson ka saag",
+      "desi vegetarian",
+      "pakistani home cooking",
+      "vegetarian main / side",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_83",
+    "recipe_name": "Kala Chana Salad",
+    "cuisine": "Vegetarian High-Protein",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Previously soaked and fully cooked black chickpeas tossed with cucumber, tomato, onion and lemon; cooking time is additional.",
+    "ingredients": [
+      {
+        "name": "National Black Chickpeas (Kala Chana)",
+        "quantity": "250 g",
+        "product_id": "PROD_005"
+      },
+      {
+        "name": "Fresh Green Salad Cucumber (Kheera)",
+        "quantity": "250 g",
+        "product_id": "PROD_064"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "100 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Juicy Lemons (Kaghzi Nimbu)",
+        "quantity": "80 g",
+        "product_id": "PROD_065"
+      },
+      {
+        "name": "Fresh Green Coriander (Hara Dhaniya)",
+        "quantity": "20 g",
+        "product_id": "PROD_056"
+      },
+      {
+        "name": "Shan Chat Masala (100g Carton)",
+        "quantity": "5 g",
+        "product_id": "PROD_118"
+      }
+    ],
+    "meal_type": "snack/refreshment",
+    "prep_time_mins": 20,
+    "difficulty": "easy",
+    "course": "Appetizer",
+    "keywords": [
+      "kala chana salad",
+      "vegetarian high-protein",
+      "pakistani home cooking",
+      "appetizer",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_84",
+    "recipe_name": "Torai Ki Sabzi",
+    "cuisine": "Desi Vegetarian",
+    "dietary_tags": [
+      "halal",
+      "vegetarian"
+    ],
+    "servings": 4,
+    "description": "Tender ridge gourd cooked down with tomatoes, onion and gentle spices for a simple summer meal.",
+    "ingredients": [
+      {
+        "name": "Fresh Ridge Gourd",
+        "quantity": "800 g",
+        "product_id": "PROD_187"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "150 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "3 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "30 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 35,
+    "difficulty": "easy",
+    "course": "Vegetarian Main / Side",
+    "keywords": [
+      "torai ki sabzi",
+      "desi vegetarian",
+      "pakistani home cooking",
+      "vegetarian main / side",
+      "family meal"
+    ]
+  },
+  {
+    "recipe_id": "REC_85",
+    "recipe_name": "Shalgam Gosht",
+    "cuisine": "Desi Traditional",
+    "dietary_tags": [
+      "halal",
+      "non-vegetarian"
+    ],
+    "servings": 4,
+    "description": "Turnips and beef simmered together in an onion and tomato gravy, popular during the winter season.",
+    "ingredients": [
+      {
+        "name": "Fresh Turnips",
+        "quantity": "600 g",
+        "product_id": "PROD_186"
+      },
+      {
+        "name": "MeatOne Prime Beef Bone-in Stew Cut (1kg)",
+        "quantity": "600 g",
+        "product_id": "PROD_098"
+      },
+      {
+        "name": "Fresh Red Onions (Desi Pyaz)",
+        "quantity": "200 g",
+        "product_id": "PROD_049"
+      },
+      {
+        "name": "Fresh Farm Tomatoes (Tamatar)",
+        "quantity": "200 g",
+        "product_id": "PROD_051"
+      },
+      {
+        "name": "Shan Ginger Garlic Paste Twin Jar (600g)",
+        "quantity": "25 g",
+        "product_id": "PROD_125"
+      },
+      {
+        "name": "National Red Chili Powder (Lal Mirch 200g)",
+        "quantity": "5 g",
+        "product_id": "PROD_110"
+      },
+      {
+        "name": "National Turmeric Powder (Haldi 100g)",
+        "quantity": "3 g",
+        "product_id": "PROD_111"
+      },
+      {
+        "name": "National Iodized Table Salt (800g Pouch)",
+        "quantity": "5 g",
+        "product_id": "PROD_109"
+      },
+      {
+        "name": "Dalda Cooking Oil (1 Litre Pouch)",
+        "quantity": "40 ml",
+        "product_id": "PROD_031"
+      }
+    ],
+    "meal_type": "lunch/dinner",
+    "prep_time_mins": 75,
+    "difficulty": "medium",
+    "course": "Main Course",
+    "keywords": [
+      "shalgam gosht",
+      "desi traditional",
+      "pakistani home cooking",
+      "main course",
+      "family meal"
+    ]
+  }
+]
