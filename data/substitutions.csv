@@ -1,0 +1,248 @@
+original_product_id,substitute_product_id,reason
+PROD_001,PROD_002,Yellow Moong Dal can replace Red Lentils with similar fast cooking time and protein content
+PROD_001,PROD_003,Chana Dal can substitute for Masoor Dal in hearty lentil gravies
+PROD_004,PROD_005,Black Chickpeas (Kala Chana) can substitute for White Chickpeas
+PROD_006,PROD_007,Sella Basmati Rice can replace Super Kernel Basmati for pilafs and biryani
+PROD_008,PROD_010,Fine Flour (Maida) can substitute for Wheat Flour in special breads and doughs
+PROD_031,PROD_032,Canola Oil is a direct 1:1 culinary substitute for Sunflower Oil
+PROD_031,PROD_033,Banaspati Ghee can replace Cooking Oil for traditional rich curries
+PROD_034,PROD_033,Banaspati Ghee is a budget-friendly alternative to Pure Desi Ghee
+PROD_035,PROD_031,Sunflower Oil is an affordable alternative for everyday shallow cooking
+PROD_049,PROD_195,Spring Onions can provide fresh allium flavor when standard red onions are unavailable
+PROD_051,PROD_148,Canned Tomato Paste can substitute for Fresh Tomatoes in curries
+PROD_054,PROD_192,Mustard Greens (Sarson) or Bathua can substitute for Fresh Spinach in curries
+PROD_074,PROD_076,Fresh Dairy Milk is an economical alternative to Tetra Pak Milk
+PROD_077,PROD_074,Fresh Milk mixed with lemon can substitute for Yogurt in marinades
+PROD_078,PROD_079,Desi Organic Eggs can substitute for Farm Eggs when higher nutrition is preferred
+PROD_094,PROD_095,Boneless Chicken Breast can replace Bone-in Chicken in quick stir-fries
+PROD_094,PROD_084,Paneer (Cottage Cheese) is the premier vegetarian substitute for Chicken
+PROD_094,PROD_013,Soy Chunks (Nutrela) provide a high-protein plant-based alternative to Chicken
+PROD_098,PROD_097,Beef Mince can replace Bone-in Beef for quicker cooking curries
+PROD_129,PROD_130,Whole Wheat Bran Bread is a high-fiber alternative to White Bread
+PROD_145,PROD_146,Spaghetti Pasta can substitute directly for Elbow Macaroni
+PROD_133,PROD_135,Refined Sugar is an economical sweetener alternative to Honey
+PROD_108,PROD_114,Garam Masala with salt and turmeric can substitute for out-of-stock Chicken Cubes
+PROD_030,PROD_006,Super Basmati Rice can substitute for out-of-stock Quinoa
+PROD_048,PROD_033,Banaspati Ghee pouch can substitute for out-of-stock Tullo Ghee Tin
+PROD_072,PROD_084,Paneer cubes can substitute for out-of-stock Button Mushrooms in curries
+PROD_093,PROD_084,Paneer Cottage Cheese can substitute for out-of-stock Tofu
+PROD_107,PROD_100,Surmai Fish Fillet can substitute for out-of-stock Prawns
+PROD_171,PROD_006,Falak Super Kernel Basmati Rice provides a comparable cooking or serving alternative to Falak Extreme Basmati Rice; adjust purchased quantity for pack size and check ingredients.
+PROD_172,PROD_020,Falak Brown Basmati Rice provides a comparable cooking or serving alternative to Guard Brown Rice; adjust purchased quantity for pack size and check ingredients.
+PROD_173,PROD_007,Guard Sella Basmati Rice provides a comparable cooking or serving alternative to Falak Sella Rice; adjust purchased quantity for pack size and check ingredients.
+PROD_174,PROD_006,Falak Super Kernel Basmati Rice provides a comparable cooking or serving alternative to Guard Supreme Basmati Rice; adjust purchased quantity for pack size and check ingredients.
+PROD_175,PROD_008,Sunridge Chakki Whole Wheat Atta provides a comparable cooking or serving alternative to Sunridge Chakki Atta 2kg; adjust purchased quantity for pack size and check ingredients.
+PROD_176,PROD_010,Bake Parlor Fine Flour (Maida) provides a comparable cooking or serving alternative to Bake Parlor Maida 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_177,PROD_016,National Gram Flour (Besan) provides a comparable cooking or serving alternative to Sunridge Besan 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_178,PROD_015,Bake Parlor Semolina (Sooji) provides a comparable cooking or serving alternative to Sunridge Suji 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_179,PROD_001,"Whole masoor can replace split masoor in dal, but its skin changes texture and requires longer cooking."
+PROD_180,PROD_002,Mehran Moong Dal Washed (Yellow Lentils) provides a comparable cooking or serving alternative to Falak Moong Washed 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_181,PROD_003,National Chana Dal (Split Bengal Gram) provides a comparable cooking or serving alternative to Falak Chana Dal 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_182,PROD_017,Mehran Mash Dal Washed (White Urad) provides a comparable cooking or serving alternative to Falak Mash Washed 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_183,PROD_004,Mehran White Chickpeas (Kabuli Chana) provides a comparable cooking or serving alternative to Falak White Chickpeas 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_184,PROD_005,National Black Chickpeas (Kala Chana) provides a comparable cooking or serving alternative to Falak Black Chickpeas 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_185,PROD_011,Fauji Rolled Oats (Whole Grain) provides a comparable cooking or serving alternative to Fauji Oats 250g; adjust purchased quantity for pack size and check ingredients.
+PROD_186,PROD_068,"Radish can replace turnip in a cooked root-vegetable curry, with a sharper flavour and adjusted cooking time."
+PROD_187,PROD_069,Bottle gourd replaces ridge gourd in a soft vegetable curry with a similar mild flavour.
+PROD_188,PROD_069,Bottle gourd replaces round gourd in a curry when cut into similarly sized pieces.
+PROD_189,PROD_069,"Bottle gourd can replace pumpkin in a savoury curry, although it is less sweet and should not replace dessert pumpkin."
+PROD_190,PROD_050,"Potato replaces arbi in a root-vegetable curry, with a firmer texture and different cooking time."
+PROD_191,PROD_050,"Potato replaces sweet potato in a savoury roast, although sweetness and texture will change."
+PROD_192,PROD_054,"Spinach can replace mustard greens in saag, producing a milder flavour and requiring less cooking."
+PROD_193,PROD_054,"Spinach can replace bathua in saag, providing similar leafy bulk with a milder flavour."
+PROD_194,PROD_056,"Fresh coriander can replace dill as a garnish, although its aroma is different."
+PROD_195,PROD_049,"Red onion replaces spring onion in cooked dishes when finely chopped, but tastes stronger."
+PROD_196,PROD_061,Fresh Green Capsicum (Shimla Mirch) provides a comparable cooking or serving alternative to Fresh Red Capsicum; adjust purchased quantity for pack size and check ingredients.
+PROD_197,PROD_061,Fresh Green Capsicum (Shimla Mirch) provides a comparable cooking or serving alternative to Fresh Yellow Capsicum; adjust purchased quantity for pack size and check ingredients.
+PROD_198,PROD_060,Cauliflower can replace broccoli in a stir-fry with a similar floret structure and different flavour.
+PROD_199,PROD_187,"Ridge gourd can replace zucchini in a cooked sabzi, but releases more water."
+PROD_200,PROD_059,"Finely shredded cabbage can replace lettuce for crunch in sandwiches, with a firmer texture."
+PROD_201,PROD_059,"Green cabbage can replace red cabbage in slaw or cooked dishes, although colour changes."
+PROD_202,PROD_050,Fresh Farm Potatoes (Aloo) provides a comparable cooking or serving alternative to Fresh Baby Potatoes; adjust purchased quantity for pack size and check ingredients.
+PROD_203,PROD_051,Fresh Farm Tomatoes (Tamatar) provides a comparable cooking or serving alternative to Fresh Cherry Tomatoes; adjust purchased quantity for pack size and check ingredients.
+PROD_204,PROD_070,"Green beans replace flat beans in a cooked sabzi, with cooking time adjusted for tenderness."
+PROD_205,PROD_052,Mature garlic replaces green garlic as a seasoning in smaller quantities because it is more pungent.
+PROD_206,PROD_129,Dawn Plain White Bread Large provides a comparable cooking or serving alternative to Dawn Sandwich Bread; adjust purchased quantity for pack size and check ingredients.
+PROD_207,PROD_129,Dawn Plain White Bread Large provides a comparable cooking or serving alternative to Dawn Milky Bread; adjust purchased quantity for pack size and check ingredients.
+PROD_208,PROD_130,Dawn Whole Wheat Bran Bread provides a comparable cooking or serving alternative to Dawn Bran Bread Small; adjust purchased quantity for pack size and check ingredients.
+PROD_209,PROD_137,Dawn Burger Buns (4 Pieces Pack) provides a comparable cooking or serving alternative to Dawn Burger Buns 8s; adjust purchased quantity for pack size and check ingredients.
+PROD_210,PROD_137,Dawn Burger Buns (4 Pieces Pack) provides a comparable cooking or serving alternative to Dawn Hot Dog Buns; adjust purchased quantity for pack size and check ingredients.
+PROD_211,PROD_129,Dawn Plain White Bread Large provides a comparable cooking or serving alternative to Dawn Shawarma Bread; adjust purchased quantity for pack size and check ingredients.
+PROD_212,PROD_142,Dawn Soft Dinner Rolls (6 Pieces) provides a comparable cooking or serving alternative to Dawn Fruit Buns; adjust purchased quantity for pack size and check ingredients.
+PROD_213,PROD_129,"White bread toasted until crisp can replace rusk for dipping in chai, though it keeps for less time."
+PROD_214,PROD_213,"Plain rusk can replace cake rusk with chai, but is less sweet and rich."
+PROD_215,PROD_213,"Crispy rusk can replace baqarkhani as a tea accompaniment, with a different texture."
+PROD_216,PROD_165,Peak Freans Sooper Original Half Roll Biscuits (112g) provides a comparable cooking or serving alternative to Peek Freans Sooper Biscuits; adjust purchased quantity for pack size and check ingredients.
+PROD_217,PROD_216,Peek Freans Sooper Biscuits provides a comparable cooking or serving alternative to Peek Freans Marie Biscuits; adjust purchased quantity for pack size and check ingredients.
+PROD_218,PROD_216,Peek Freans Sooper Biscuits provides a comparable cooking or serving alternative to Peek Freans Gluco Biscuits; adjust purchased quantity for pack size and check ingredients.
+PROD_219,PROD_216,"Plain Sooper biscuits replace peanut biscuits as a tea snack, but are not an allergy-certified substitute."
+PROD_220,PROD_217,Peek Freans Marie Biscuits provides a comparable cooking or serving alternative to Peek Freans Click Biscuits; adjust purchased quantity for pack size and check ingredients.
+PROD_221,PROD_166,Peak Freans Rio Strawberry Cream Biscuits (Half Roll 72g) provides a comparable cooking or serving alternative to Peek Freans Rio Vanilla; adjust purchased quantity for pack size and check ingredients.
+PROD_222,PROD_129,Dawn Plain White Bread Large provides a comparable cooking or serving alternative to Dawn Plain Bread Small; adjust purchased quantity for pack size and check ingredients.
+PROD_223,PROD_142,Dawn Soft Dinner Rolls (6 Pieces) provides a comparable cooking or serving alternative to Dawn Dinner Rolls 12s; adjust purchased quantity for pack size and check ingredients.
+PROD_224,PROD_114,"Garam masala provides a base seasoning for chapli kabab when the mix is unavailable, with salt, chilli and coriander added separately."
+PROD_225,PROD_114,"Garam masala provides a base for seekh kabab when the mix is unavailable, with salt and chilli added separately."
+PROD_226,PROD_114,"Garam masala can season grilled chicken in place of tikka mix, but needs separate salt, chilli and lemon."
+PROD_227,PROD_114,"Garam masala provides warming spices for qorma when recipe mix is unavailable, with salt and chilli added separately."
+PROD_228,PROD_114,"Garam masala provides warming spices for haleem when recipe mix is unavailable, with salt and chilli added separately."
+PROD_229,PROD_114,"Garam masala provides warming spices for broth when paya mix is unavailable, with salt and chilli added separately."
+PROD_230,PROD_114,"Garam masala can season a meat curry in place of achar gosht mix, but separate pickle spices are needed for an achari flavour."
+PROD_231,PROD_115,Shan Special Karachi Biryani Recipe Mix provides a comparable cooking or serving alternative to National Biryani Mix; adjust purchased quantity for pack size and check ingredients.
+PROD_232,PROD_116,Shan Chicken Karahi Recipe Mix (50g) provides a comparable cooking or serving alternative to National Karahi Gosht Mix; adjust purchased quantity for pack size and check ingredients.
+PROD_233,PROD_110,National Red Chili Powder (Lal Mirch 200g) provides a comparable cooking or serving alternative to Mehran Red Chilli Powder; adjust purchased quantity for pack size and check ingredients.
+PROD_234,PROD_111,National Turmeric Powder (Haldi 100g) provides a comparable cooking or serving alternative to Mehran Turmeric Powder; adjust purchased quantity for pack size and check ingredients.
+PROD_235,PROD_113,National Coriander Powder (Dhaniya 100g) provides a comparable cooking or serving alternative to Mehran Coriander Powder; adjust purchased quantity for pack size and check ingredients.
+PROD_236,PROD_112,Shan Cumin Seeds Whole (Zeera 100g) provides a comparable cooking or serving alternative to Mehran Cumin Seeds; adjust purchased quantity for pack size and check ingredients.
+PROD_237,PROD_118,Shan Chat Masala (100g Carton) provides a comparable cooking or serving alternative to National Chaat Masala; adjust purchased quantity for pack size and check ingredients.
+PROD_238,PROD_119,"Black pepper replaces white pepper in small amounts, with a stronger flavour and visible dark specks."
+PROD_239,PROD_149,National Tomato Ketchup Squeezy (500g) provides a comparable cooking or serving alternative to Shangrila Tomato Ketchup; adjust purchased quantity for pack size and check ingredients.
+PROD_240,PROD_149,National Tomato Ketchup Squeezy (500g) provides a comparable cooking or serving alternative to National Tomato Ketchup 1kg; adjust purchased quantity for pack size and check ingredients.
+PROD_241,PROD_151,Young's Real Mayonnaise Bottle (500ml) provides a comparable cooking or serving alternative to Young's Mayonnaise 200ml; adjust purchased quantity for pack size and check ingredients.
+PROD_242,PROD_151,Young's Real Mayonnaise Bottle (500ml) provides a comparable cooking or serving alternative to Young's Mayonnaise 1L; adjust purchased quantity for pack size and check ingredients.
+PROD_243,PROD_244,Shan Mixed Pickle provides a comparable cooking or serving alternative to National Mixed Pickle; adjust purchased quantity for pack size and check ingredients.
+PROD_244,PROD_243,National Mixed Pickle provides a comparable cooking or serving alternative to Shan Mixed Pickle; adjust purchased quantity for pack size and check ingredients.
+PROD_245,PROD_243,"Mixed pickle can replace mango pickle as a meal accompaniment, with different vegetables and spices."
+PROD_246,PROD_134,Mitchell's Mixed Fruit Jam (400g Jar) provides a comparable cooking or serving alternative to Mitchell's Strawberry Jam; adjust purchased quantity for pack size and check ingredients.
+PROD_247,PROD_134,Mitchell's Mixed Fruit Jam (400g Jar) provides a comparable cooking or serving alternative to National Mixed Fruit Jam; adjust purchased quantity for pack size and check ingredients.
+PROD_248,PROD_134,"Mixed fruit jam replaces marmalade as a toast spread, with a sweeter flavour and less citrus bitterness."
+PROD_249,PROD_126,Mitchell's White Synthetic Vinegar (800ml) provides a comparable cooking or serving alternative to Shangrila Synthetic Vinegar; adjust purchased quantity for pack size and check ingredients.
+PROD_250,PROD_126,Mitchell's White Synthetic Vinegar (800ml) provides a comparable cooking or serving alternative to National Synthetic Vinegar; adjust purchased quantity for pack size and check ingredients.
+PROD_251,PROD_127,Shangrila Soy Sauce Bottle (300ml) provides a comparable cooking or serving alternative to National Soy Sauce; adjust purchased quantity for pack size and check ingredients.
+PROD_252,PROD_128,Shangrila Chilli Sauce Bottle (300ml) provides a comparable cooking or serving alternative to National Chilli Sauce; adjust purchased quantity for pack size and check ingredients.
+PROD_253,PROD_139,"Hazelnut cocoa spread replaces chocolate spread on toast, but introduces nuts and requires an allergy check."
+PROD_254,PROD_159,Penne can replace lasagne sheets in a pasta bake if the dish is assembled as a mixed casserole instead of layers.
+PROD_255,PROD_014,Bake Parlor Roasted Vermicelli (Seviyan) provides a comparable cooking or serving alternative to Kolson Vermicelli; adjust purchased quantity for pack size and check ingredients.
+PROD_256,PROD_257,"Strawberry custard powder replaces vanilla custard powder as a thickener for dessert, changing colour and flavour."
+PROD_257,PROD_256,"Vanilla custard powder replaces strawberry custard powder as a thickener for dessert, changing colour and flavour."
+PROD_258,PROD_027,Rafhan Corn Flour (Pure Maize Starch) provides a comparable cooking or serving alternative to National Cornflour; adjust purchased quantity for pack size and check ingredients.
+PROD_259,PROD_074,Olper's Full Cream Milk (Tetra Pak 1L) provides a comparable cooking or serving alternative to Haleeb Full Cream Milk; adjust purchased quantity for pack size and check ingredients.
+PROD_260,PROD_074,Olper's Full Cream Milk (Tetra Pak 1L) provides a comparable cooking or serving alternative to Nurpur Full Cream Milk; adjust purchased quantity for pack size and check ingredients.
+PROD_261,PROD_259,"Full-cream milk replaces low-fat milk in tea and cooking, but increases fat content."
+PROD_262,PROD_077,Nestle Plain Sweet & Tasty Yogurt (Dahi 400g) provides a comparable cooking or serving alternative to Nestle MilkPak Yogurt; adjust purchased quantity for pack size and check ingredients.
+PROD_263,PROD_085,Olper's Dairy Cream (Tetra Pak 200ml) provides a comparable cooking or serving alternative to Haleeb Dairy Cream; adjust purchased quantity for pack size and check ingredients.
+PROD_264,PROD_085,Olper's Dairy Cream (Tetra Pak 200ml) provides a comparable cooking or serving alternative to Nurpur Dairy Cream; adjust purchased quantity for pack size and check ingredients.
+PROD_265,PROD_082,Adams Cheddar Cheese Slices (200g - 10 Slices) provides a comparable cooking or serving alternative to Adams Cheddar Cheese Block; adjust purchased quantity for pack size and check ingredients.
+PROD_266,PROD_083,Adams Mozzarella Cheese Block (250g) provides a comparable cooking or serving alternative to Adams Mozzarella 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_267,PROD_080,Nurpur Salted Butter (200g Block) provides a comparable cooking or serving alternative to Nurpur Butter 100g; adjust purchased quantity for pack size and check ingredients.
+PROD_268,PROD_085,Olper's Dairy Cream (Tetra Pak 200ml) provides a comparable cooking or serving alternative to Nestle MilkPak Cream; adjust purchased quantity for pack size and check ingredients.
+PROD_269,PROD_031,Dalda Cooking Oil (1 Litre Pouch) provides a comparable cooking or serving alternative to Dalda Cooking Oil 3L; adjust purchased quantity for pack size and check ingredients.
+PROD_270,PROD_032,Dalda Canola Cooking Oil (1 Litre Bottle) provides a comparable cooking or serving alternative to Dalda Canola Oil 3L; adjust purchased quantity for pack size and check ingredients.
+PROD_271,PROD_031,Dalda Cooking Oil (1 Litre Pouch) provides a comparable cooking or serving alternative to Sufi Cooking Oil 1L; adjust purchased quantity for pack size and check ingredients.
+PROD_272,PROD_031,Dalda Cooking Oil (1 Litre Pouch) provides a comparable cooking or serving alternative to Habib Cooking Oil 1L; adjust purchased quantity for pack size and check ingredients.
+PROD_273,PROD_038,Eva Canola Cooking Oil (1 Litre Pouch) provides a comparable cooking or serving alternative to Eva Canola Oil 3L; adjust purchased quantity for pack size and check ingredients.
+PROD_274,PROD_033,Dalda Banaspati Ghee with VTF (1 Kg Pouch) provides a comparable cooking or serving alternative to Dalda Banaspati 2.5kg; adjust purchased quantity for pack size and check ingredients.
+PROD_275,PROD_043,Sufi Banaspati Ghee (1 Kg Pouch) provides a comparable cooking or serving alternative to Sufi Banaspati 2.5kg; adjust purchased quantity for pack size and check ingredients.
+PROD_276,PROD_099,"Bone-in mutton replaces leg meat in a curry, but requires adjusted cooking time and edible-weight allowance."
+PROD_277,PROD_099,"Bone-in mutton replaces chops in a braise, but does not reproduce a grilled chop presentation."
+PROD_278,PROD_099,Bone-in mutton replaces shoulder in slow-cooked curries with adjusted cooking time.
+PROD_279,PROD_099,Bone-in mutton replaces boneless mutton in curry with extra purchased weight allowed for bones.
+PROD_280,PROD_105,"Boneless beef cubes replace steak in a pan-cooked beef dish when sliced thinly, with adjusted cooking time."
+PROD_281,PROD_098,"Bone-in beef stew pieces replace shank in broth or stew, with less marrow and adjusted cooking time."
+PROD_282,PROD_098,Bone-in beef stew pieces replace ribs in a braise with adjusted cooking time.
+PROD_283,PROD_287,"Mutton liver replaces chicken liver in kaleji masala, but has a stronger flavour and needs adjusted cooking time."
+PROD_284,PROD_283,"Chicken liver can replace gizzards in an adapted offal masala, but has a softer texture and cooks much faster."
+PROD_285,PROD_103,Chicken drumsticks replace thighs in curries and roasts with similar dark meat and adjusted cooking time.
+PROD_286,PROD_095,MeatOne Fresh Boneless Chicken Breast Fillet provides a comparable cooking or serving alternative to MeatOne Chicken Breast 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_287,PROD_283,Chicken liver replaces mutton liver in kaleji masala with a milder flavour and shorter cooking time.
+PROD_288,PROD_103,MeatOne Chicken Drumsticks (Legs 1kg) provides a comparable cooking or serving alternative to MeatOne Chicken Drumsticks 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_289,PROD_104,MeatOne Chicken Wings (1kg) provides a comparable cooking or serving alternative to MeatOne Chicken Wings 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_290,PROD_097,MeatOne Prime Veal Beef Mince (Qeema 1kg) provides a comparable cooking or serving alternative to MeatOne Beef Mince 500g; adjust purchased quantity for pack size and check ingredients.
+PROD_291,PROD_297,"Guava replaces banana as a fresh snack or fruit-chaat ingredient, with a firmer texture and lower sweetness."
+PROD_292,PROD_293,"Sindhri Mangoes replaces Chaunsa Mangoes as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_293,PROD_292,"Chaunsa Mangoes replaces Sindhri Mangoes as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_294,PROD_295,"Golden Apples replaces Kashmiri Red Apples as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_295,PROD_294,"Kashmiri Red Apples replaces Golden Apples as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_296,PROD_307,"Fresh Sweet Lime replaces Fresh Kinnow Oranges as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_297,PROD_294,"Kashmiri Red Apples replaces Fresh Guava as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_298,PROD_299,"Seedless grapes replace pomegranate arils in fruit salad, with less tartness and larger pieces."
+PROD_299,PROD_300,"Black Grapes replaces Green Seedless Grapes as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_300,PROD_299,"Green Seedless Grapes replaces Black Grapes as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_301,PROD_302,"Fresh Muskmelon replaces Fresh Watermelon as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_302,PROD_301,"Fresh Watermelon replaces Fresh Muskmelon as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_303,PROD_291,"Banana replaces papaya in a smoothie or fruit chaat, producing a thicker and sweeter result."
+PROD_304,PROD_305,"Fresh Plums replaces Fresh Peaches as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_305,PROD_304,"Fresh Peaches replaces Fresh Plums as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_306,PROD_304,"Peaches replace apricots in a fruit salad, with larger pieces and a different sweet-tart balance."
+PROD_307,PROD_296,"Fresh Kinnow Oranges replaces Fresh Sweet Lime as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_308,PROD_296,"Kinnow replaces grapefruit in fruit salad with a sweeter, less bitter citrus flavour."
+PROD_309,PROD_299,"Seedless grapes replace strawberries in fruit salad, changing flavour and texture."
+PROD_310,PROD_294,"Kashmiri Red Apples replaces Fresh Pears as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_311,PROD_294,"Apple replaces persimmon as a fresh snack, with different sweetness and texture."
+PROD_312,PROD_291,"Banana replaces chikoo in a milkshake, with a different flavour and similar thick texture."
+PROD_313,PROD_314,"Dhakki Dates replaces Aseel Dates as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_314,PROD_313,"Aseel Dates replaces Dhakki Dates as a seasonal fruit snack or salad ingredient, with flavour and texture differences."
+PROD_315,PROD_294,"Apple replaces ber as a crisp fruit snack, with a different sweet-tart balance."
+PROD_316,PROD_317,K&N's Fun Nuggets provides a comparable cooking or serving alternative to K&N's Chicken Nuggets; adjust purchased quantity for pack size and check ingredients.
+PROD_317,PROD_316,K&N's Chicken Nuggets provides a comparable cooking or serving alternative to K&N's Fun Nuggets; adjust purchased quantity for pack size and check ingredients.
+PROD_318,PROD_101,K&N's Chicken Seekh Kabab Pack (500g) provides a comparable cooking or serving alternative to K&N's Seekh Kabab 540g; adjust purchased quantity for pack size and check ingredients.
+PROD_319,PROD_318,"Seekh kabab replaces chapli kabab in a snack platter, with a different shape and seasoning."
+PROD_320,PROD_102,K&N's Chicken Kofta Pack (500g) provides a comparable cooking or serving alternative to K&N's Chicken Kofta 300g; adjust purchased quantity for pack size and check ingredients.
+PROD_321,PROD_316,"Chicken nuggets replace a burger patty when arranged inside a bun, with extra breading and a different shape."
+PROD_322,PROD_316,"Chicken nuggets replace tempura chicken as a cooked snack, with a different coating."
+PROD_323,PROD_316,"Chicken nuggets replace croquettes in a snack platter, with a different filling and coating."
+PROD_324,PROD_325,Mon Salwa Chicken Samosa provides a comparable cooking or serving alternative to K&N's Chicken Samosa; adjust purchased quantity for pack size and check ingredients.
+PROD_325,PROD_324,K&N's Chicken Samosa provides a comparable cooking or serving alternative to Mon Salwa Chicken Samosa; adjust purchased quantity for pack size and check ingredients.
+PROD_326,PROD_335,"Vegetable spring rolls replace vegetable samosas in an iftar platter, with a thinner wrapper and different shape."
+PROD_327,PROD_328,Mon Salwa Plain Paratha provides a comparable cooking or serving alternative to Dawn Frozen Plain Paratha; adjust purchased quantity for pack size and check ingredients.
+PROD_328,PROD_327,Dawn Frozen Plain Paratha provides a comparable cooking or serving alternative to Mon Salwa Plain Paratha; adjust purchased quantity for pack size and check ingredients.
+PROD_329,PROD_327,"Plain paratha replaces whole-wheat paratha at breakfast, but contains less whole-grain fibre."
+PROD_330,PROD_058,"Fresh peas replace frozen peas in pulao or sabzi after shelling, with cooking time adjusted for tenderness."
+PROD_331,PROD_058,"Green peas replace sweet corn in vegetable fried rice, changing sweetness and texture rather than serving as a direct soup substitute."
+PROD_332,PROD_050,"Fresh potatoes cut into sticks can replace frozen fries, but require washing, drying and longer cooking."
+PROD_333,PROD_316,"Chicken nuggets replace tender pops in a snack platter, with a different shape and coating."
+PROD_334,PROD_316,"Plain chicken nuggets replace vegetable-enriched chicken nuggets as a snack, with a different vegetable content."
+PROD_335,PROD_326,"Vegetable samosas replace vegetable spring rolls in an iftar platter, with a thicker pastry and different shape."
+PROD_336,PROD_337,"Jam-e-Shirin replaces Rooh Afza in diluted sharbat, with a different floral flavour and sweetness adjusted to taste."
+PROD_337,PROD_336,"Rooh Afza replaces Jam-e-Shirin in diluted sharbat, with a different floral flavour and sweetness adjusted to taste."
+PROD_338,PROD_339,Coca-Cola 1.5L provides a comparable cooking or serving alternative to Pepsi 1.5L; adjust purchased quantity for pack size and check ingredients.
+PROD_339,PROD_338,Pepsi 1.5L provides a comparable cooking or serving alternative to Coca-Cola 1.5L; adjust purchased quantity for pack size and check ingredients.
+PROD_340,PROD_342,7-Up 1.5L provides a comparable cooking or serving alternative to Sprite 1.5L; adjust purchased quantity for pack size and check ingredients.
+PROD_341,PROD_340,"Lemon-lime soda replaces orange soda as a fizzy refreshment, with a different flavour."
+PROD_342,PROD_340,Sprite 1.5L provides a comparable cooking or serving alternative to 7-Up 1.5L; adjust purchased quantity for pack size and check ingredients.
+PROD_343,PROD_168,Pakola Ice Cream Soda Can (250ml) provides a comparable cooking or serving alternative to Pakola Ice Cream Soda 1.5L; adjust purchased quantity for pack size and check ingredients.
+PROD_344,PROD_345,Aquafina Drinking Water provides a comparable cooking or serving alternative to Nestle Pure Life Water; adjust purchased quantity for pack size and check ingredients.
+PROD_345,PROD_344,Nestle Pure Life Water provides a comparable cooking or serving alternative to Aquafina Drinking Water; adjust purchased quantity for pack size and check ingredients.
+PROD_346,PROD_347,"Ovaltine replaces Milo as a malt drink powder, but sweetness, milk content and fortification differ."
+PROD_347,PROD_346,"Milo replaces Ovaltine as a malt drink powder, but sweetness, milk content and fortification differ."
+PROD_348,PROD_349,Vital Green Tea provides a comparable cooking or serving alternative to Tapal Green Tea Lemon; adjust purchased quantity for pack size and check ingredients.
+PROD_349,PROD_348,Tapal Green Tea Lemon provides a comparable cooking or serving alternative to Vital Green Tea; adjust purchased quantity for pack size and check ingredients.
+PROD_350,PROD_131,Tapal Danedar Black Tea Leaves (400g) provides a comparable cooking or serving alternative to Vital Tea 400g; adjust purchased quantity for pack size and check ingredients.
+PROD_351,PROD_131,Tapal Danedar Black Tea Leaves (400g) provides a comparable cooking or serving alternative to Lipton Yellow Label 400g; adjust purchased quantity for pack size and check ingredients.
+PROD_352,PROD_353,"Mango juice replaces apple juice as a fruit refreshment, with a thicker texture and different flavour."
+PROD_353,PROD_167,Nestle Fruita Vitals Chaunsa Mango Nectar (1 Litre Tetra Pak) provides a comparable cooking or serving alternative to Shezan Mango Juice; adjust purchased quantity for pack size and check ingredients.
+PROD_354,PROD_337,"Jam-e-Shirin replaces orange squash as a diluted sweet refreshment, with a different flavour and dilution ratio."
+PROD_355,PROD_131,Tapal Danedar Black Tea Leaves (400g) provides a comparable cooking or serving alternative to Tapal Danedar Tea 200g; adjust purchased quantity for pack size and check ingredients.
+PROD_356,PROD_357,Laundry detergent powder replaces laundry soap for washing clothes when dosed according to its label.
+PROD_357,PROD_358,"Surf Excel Washing Powder serves the same household purpose as Bonus Laundry Powder; check size, fit and label directions before use."
+PROD_358,PROD_357,"Bonus Laundry Powder serves the same household purpose as Surf Excel Washing Powder; check size, fit and label directions before use."
+PROD_359,PROD_357,"Bonus Laundry Powder serves the same household purpose as Express Power Detergent; check size, fit and label directions before use."
+PROD_360,PROD_361,Dishwashing liquid replaces dishwashing bar for cleaning utensils when dosed according to its label.
+PROD_361,PROD_360,Dishwashing bar replaces dishwashing liquid for cleaning utensils with a suitable sponge and thorough rinsing.
+PROD_362,PROD_363,"Tulip Facial Tissues serves the same household purpose as Rose Petal Facial Tissues; check size, fit and label directions before use."
+PROD_363,PROD_362,"Rose Petal Facial Tissues serves the same household purpose as Tulip Facial Tissues; check size, fit and label directions before use."
+PROD_364,PROD_365,"Tulip Toilet Rolls serves the same household purpose as Rose Petal Toilet Rolls; check size, fit and label directions before use."
+PROD_365,PROD_364,"Rose Petal Toilet Rolls serves the same household purpose as Tulip Toilet Rolls; check size, fit and label directions before use."
+PROD_366,PROD_367,"Shield Baby Wipes serves the same household purpose as Canbebe Baby Wipes; check size, fit and label directions before use."
+PROD_367,PROD_366,"Canbebe Baby Wipes serves the same household purpose as Shield Baby Wipes; check size, fit and label directions before use."
+PROD_368,PROD_369,"Molfix Diapers Medium serves the same household purpose as Canbebe Diapers Medium; check size, fit and label directions before use."
+PROD_369,PROD_368,"Canbebe Diapers Medium serves the same household purpose as Molfix Diapers Medium; check size, fit and label directions before use."
+PROD_370,PROD_368,"Canbebe Diapers Medium serves the same household purpose as Pampers Diapers Medium; check size, fit and label directions before use."
+PROD_371,PROD_013,"Rehydrated soy chunks can replace tofu in a curry as a plant-protein option, but are firmer and unsuitable for silky desserts."
+PROD_372,PROD_146,"Regular wheat spaghetti replaces whole-wheat spaghetti in pasta dishes, with less whole-grain fibre."
+PROD_373,PROD_080,"Butter replaces margarine in toast or baking, but adds dairy and may require adjusting salt and water."
+PROD_374,PROD_085,"Dairy cream replaces coconut cream in a non-vegan curry or dessert, but introduces milk and removes coconut flavour."
+PROD_074,PROD_259,Haleeb full-cream milk replaces Olper's milk in tea and cooking with a comparable dairy base.
+PROD_075,PROD_260,Nurpur full-cream milk replaces MilkPak in tea and cooking with a comparable dairy base.
+PROD_131,PROD_351,Lipton black tea replaces Tapal Danedar in chai with brewing strength adjusted to taste.
+PROD_351,PROD_355,Tapal Danedar replaces Lipton black tea in chai with brewing strength adjusted to taste.
+PROD_006,PROD_172,Brown rice replaces white basmati in a rice dish with more fibre and a longer cooking time.
+PROD_020,PROD_171,White basmati replaces brown rice in rice dishes with less fibre and a shorter cooking time.
+PROD_084,PROD_371,"Firm silken tofu replaces paneer in a gently cooked palak dish without dairy, but contains soy and is more fragile."
+PROD_371,PROD_084,"Paneer replaces tofu in a vegetarian curry, but introduces milk and is unsuitable for vegan or dairy-free diets."
+PROD_084,PROD_013,"Hydrated soy chunks replace paneer as a plant-protein curry ingredient, with a firmer texture and a soy allergen."
+PROD_146,PROD_372,Whole-wheat spaghetti replaces regular spaghetti with more whole-grain fibre and adjusted cooking time.
+PROD_080,PROD_373,"Margarine replaces butter on toast or in suitable baking recipes, but its milk ingredients and water content must be checked."
+PROD_085,PROD_374,"Coconut cream replaces dairy cream in an adapted curry or dessert, adding coconut flavour and a different fat profile."
+PROD_093,PROD_371,"Firm silken tofu provides an available soy-based alternative to unavailable extra-firm silken tofu, with more delicate handling."
+PROD_072,PROD_198,"Broccoli replaces mushrooms as a vegetable in a stir-fry, with a different flavour and texture."
+PROD_108,PROD_229,"Paya spice mix can season homemade broth when stock cubes are unavailable, but meat and salt must be supplied separately."
