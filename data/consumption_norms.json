@@ -1,0 +1,315 @@
+{
+  "source": "Pakistan Household Integrated Economic Survey (HIES) & National Dietary Guidelines Benchmark",
+  "notes": "Daily and monthly nutritional per-capita consumption norms for Pakistani households; appended norms are illustrative planning estimates, not measured HIES values. Bread/atta, coffee/tea and frozen/fresh vegetables are alternatives; the current optimizer does not enforce mutual exclusion. See expansion_provenance.json.",
+  "staples": [
+    {
+      "staple_id": "STAPLE_WHEAT",
+      "name": "Wheat Flour (Atta)",
+      "category": "Grains & Pulses",
+      "daily_grams_per_person": 250.0,
+      "monthly_kg_per_person": 7.5,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "chakki atta",
+      "preferred_skus": ["PROD_009", "PROD_008"]
+    },
+    {
+      "staple_id": "STAPLE_RICE",
+      "name": "Basmati Rice (Chawal)",
+      "category": "Grains & Pulses",
+      "daily_grams_per_person": 100.0,
+      "monthly_kg_per_person": 3.0,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "basmati rice",
+      "preferred_skus": ["PROD_006", "PROD_007"]
+    },
+    {
+      "staple_id": "STAPLE_OIL",
+      "name": "Cooking Oil / Banaspati Ghee",
+      "category": "Oil & Ghee",
+      "daily_grams_per_person": 40.0,
+      "monthly_kg_per_person": 1.2,
+      "unit": "L",
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "cooking oil",
+      "preferred_skus": ["PROD_031", "PROD_038", "PROD_037"]
+    },
+    {
+      "staple_id": "STAPLE_PULSES",
+      "name": "Dals & Pulses (Masoor, Chana, Moong)",
+      "category": "Grains & Pulses",
+      "daily_grams_per_person": 45.0,
+      "monthly_kg_per_person": 1.35,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "masoor dal",
+      "preferred_skus": ["PROD_001", "PROD_002", "PROD_003"]
+    },
+    {
+      "staple_id": "STAPLE_CHICKEN",
+      "name": "Fresh Broiler Chicken",
+      "category": "Meat & Poultry",
+      "daily_grams_per_person": 100.0,
+      "monthly_kg_per_person": 3.0,
+      "essential": true,
+      "dietary_type": "non-vegetarian",
+      "default_keyword": "fresh chicken",
+      "preferred_skus": ["PROD_094", "PROD_095", "PROD_103"]
+    },
+    {
+      "staple_id": "STAPLE_BEEF",
+      "name": "Fresh Beef / Mutton",
+      "category": "Meat & Poultry",
+      "daily_grams_per_person": 50.0,
+      "monthly_kg_per_person": 1.5,
+      "essential": false,
+      "dietary_type": "non-vegetarian",
+      "default_keyword": "boneless beef",
+      "preferred_skus": ["PROD_097", "PROD_098", "PROD_099"]
+    },
+    {
+      "staple_id": "STAPLE_FISH",
+      "name": "Fresh Fish (Surmai / Rahoo)",
+      "category": "Meat & Poultry",
+      "daily_grams_per_person": 25.0,
+      "monthly_kg_per_person": 0.75,
+      "essential": false,
+      "dietary_type": "non-vegetarian",
+      "default_keyword": "fish fillet",
+      "preferred_skus": ["PROD_100"]
+    },
+    {
+      "staple_id": "STAPLE_EGGS",
+      "name": "Farm Fresh Eggs (Dozen)",
+      "category": "Dairy & Eggs",
+      "daily_grams_per_person": 0.67,
+      "monthly_kg_per_person": 20.0,
+      "unit": "pcs",
+      "essential": true,
+      "dietary_type": "non-vegetarian",
+      "default_keyword": "eggs",
+      "preferred_skus": ["PROD_078"]
+    },
+    {
+      "staple_id": "STAPLE_MILK",
+      "name": "Fresh / Tetra Pak Milk",
+      "category": "Dairy & Eggs",
+      "daily_grams_per_person": 250.0,
+      "monthly_kg_per_person": 7.5,
+      "unit": "L",
+      "essential": true,
+      "dietary_type": "dairy",
+      "default_keyword": "milk",
+      "preferred_skus": ["PROD_074", "PROD_075", "PROD_076"]
+    },
+    {
+      "staple_id": "STAPLE_ONIONS",
+      "name": "Fresh Red Onions (Desi Pyaz)",
+      "category": "Vegetables",
+      "daily_grams_per_person": 65.0,
+      "monthly_kg_per_person": 2.0,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "onions",
+      "preferred_skus": ["PROD_049"]
+    },
+    {
+      "staple_id": "STAPLE_POTATOES",
+      "name": "Fresh Farm Potatoes (Aloo)",
+      "category": "Vegetables",
+      "daily_grams_per_person": 65.0,
+      "monthly_kg_per_person": 2.0,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "potatoes",
+      "preferred_skus": ["PROD_050"]
+    },
+    {
+      "staple_id": "STAPLE_TOMATOES",
+      "name": "Fresh Farm Tomatoes (Tamatar)",
+      "category": "Vegetables",
+      "daily_grams_per_person": 50.0,
+      "monthly_kg_per_person": 1.5,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "tomatoes",
+      "preferred_skus": ["PROD_051"]
+    },
+    {
+      "staple_id": "STAPLE_GINGER_GARLIC",
+      "name": "Fresh Ginger & Garlic (Adrak/Lehsan)",
+      "category": "Vegetables",
+      "daily_grams_per_person": 20.0,
+      "monthly_kg_per_person": 0.6,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "garlic",
+      "preferred_skus": ["PROD_052", "PROD_053"]
+    },
+    {
+      "staple_id": "STAPLE_TEA",
+      "name": "Tapal Danedar Black Tea",
+      "category": "Bakery & Breakfast",
+      "daily_grams_per_person": 7.0,
+      "monthly_kg_per_person": 0.2,
+      "essential": false,
+      "dietary_type": "all",
+      "default_keyword": "danedar tea",
+      "preferred_skus": ["PROD_131", "PROD_132"]
+    },
+    {
+      "staple_id": "STAPLE_SUGAR",
+      "name": "Refined White Sugar",
+      "category": "Bakery & Breakfast",
+      "daily_grams_per_person": 30.0,
+      "monthly_kg_per_person": 1.0,
+      "essential": false,
+      "dietary_type": "all",
+      "default_keyword": "sugar",
+      "preferred_skus": ["PROD_135"]
+    },
+    {
+      "staple_id": "STAPLE_SALT",
+      "name": "National Iodized Table Salt",
+      "category": "Spices, Sauces & Condiments",
+      "daily_grams_per_person": 10.0,
+      "monthly_kg_per_person": 0.3,
+      "essential": true,
+      "dietary_type": "all",
+      "default_keyword": "table salt",
+      "preferred_skus": ["PROD_109"]
+    },
+  {
+    "staple_id": "STAPLE_FRUITS",
+    "name": "Fresh Seasonal Fruits",
+    "category": "Fruits",
+    "daily_grams_per_person": 100.0,
+    "monthly_kg_per_person": 3.0,
+    "essential": true,
+    "dietary_type": "all",
+    "default_keyword": "seasonal fruit",
+    "preferred_skus": [
+      "PROD_291",
+      "PROD_294",
+      "PROD_297"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_GREEN_VEGETABLES",
+    "name": "Fresh Green Vegetables",
+    "category": "Vegetables",
+    "daily_grams_per_person": 100.0,
+    "monthly_kg_per_person": 3.0,
+    "essential": true,
+    "dietary_type": "all",
+    "default_keyword": "green vegetables",
+    "preferred_skus": [
+      "PROD_054",
+      "PROD_062",
+      "PROD_060",
+      "PROD_057",
+      "PROD_058"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_YOGURT",
+    "name": "Plain Yogurt / Dahi",
+    "category": "Dairy & Eggs",
+    "daily_grams_per_person": 60.0,
+    "monthly_kg_per_person": 1.8,
+    "essential": false,
+    "dietary_type": "dairy",
+    "default_keyword": "plain yogurt",
+    "preferred_skus": [
+      "PROD_262",
+      "PROD_077"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_FROZEN_FOODS",
+    "name": "Frozen Vegetables",
+    "category": "Frozen Foods",
+    "daily_grams_per_person": 20.0,
+    "monthly_kg_per_person": 0.6,
+    "essential": false,
+    "dietary_type": "all",
+    "default_keyword": "frozen peas",
+    "preferred_skus": [
+      "PROD_330",
+      "PROD_331"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_BREAD",
+    "name": "Prepared Bread (Alternative to Atta)",
+    "category": "Bakery & Breakfast",
+    "daily_grams_per_person": 40.0,
+    "monthly_kg_per_person": 1.2,
+    "essential": false,
+    "dietary_type": "all",
+    "default_keyword": "bran bread",
+    "preferred_skus": [
+      "PROD_208",
+      "PROD_206"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_COFFEE",
+    "name": "Instant Coffee (Alternative to Tea)",
+    "category": "Bakery & Breakfast",
+    "daily_grams_per_person": 2.0,
+    "monthly_kg_per_person": 0.06,
+    "essential": false,
+    "dietary_type": "all",
+    "default_keyword": "instant coffee",
+    "preferred_skus": [
+      "PROD_136"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_SNACKS",
+    "name": "Snacks and Biscuits",
+    "category": "Bakery & Breakfast",
+    "daily_grams_per_person": 15.0,
+    "monthly_kg_per_person": 0.45,
+    "essential": false,
+    "dietary_type": "all",
+    "default_keyword": "marie biscuits",
+    "preferred_skus": [
+      "PROD_217",
+      "PROD_216"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_SPICES",
+    "name": "Ground Spices (Monthly Aggregate)",
+    "category": "Spices & Seasoning",
+    "daily_grams_per_person": 3.0,
+    "monthly_kg_per_person": 0.09,
+    "essential": false,
+    "dietary_type": "all",
+    "default_keyword": "coriander powder",
+    "preferred_skus": [
+      "PROD_235",
+      "PROD_113"
+    ]
+  },
+  {
+    "staple_id": "STAPLE_CONDIMENTS",
+    "name": "Cooking Condiments (Excluding Salt)",
+    "category": "Pantry Essentials",
+    "daily_grams_per_person": 5.0,
+    "monthly_kg_per_person": 0.15,
+    "essential": false,
+    "dietary_type": "all",
+    "default_keyword": "tomato ketchup",
+    "preferred_skus": [
+      "PROD_239",
+      "PROD_149"
+    ]
+  }
+]
+}
+
