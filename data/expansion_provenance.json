@@ -1,0 +1,175 @@
+{
+  "review_date": "2026-11-16",
+  "currency": "PKR",
+  "scope": {
+    "products": "PROD_171-PROD_374",
+    "recipes": "REC_36-REC_85",
+    "norms": "Nine appended planning norms",
+    "preserved": "Original 170 products, 35 recipes, 28 substitutions and 16 norms are unchanged."
+  },
+  "methodology": [
+    "This is a curated planning and testing catalog, not a live retailer inventory or a complete retail-price scrape.",
+    "Prices and package sizes are estimates informed by sampled Pakistani listings unless explicitly marked as a matching observed listing below; store, city, date and promotion can change prices.",
+    "The brand field uses real retail brands, including international brands sold or imported into Pakistan; fresh market produce is honestly labelled Unbranded rather than assigned an invented brand.",
+    "Availability is a synthetic stock-out scenario for substitution testing, not verified current stock or seasonal supply.",
+    "Nutrition profiles are qualitative food-category descriptions, not laboratory nutrient measurements or claims about exact branded formulations.",
+    "Food halal tags follow the requested Pakistan-market catalog assumption; individual batch certification was not independently verified.",
+    "No new nut-free claims are made; substitution reasons highlight introduced milk or nuts where relevant and are culinary alternatives, not allergy clearance.",
+    "Recipe descriptions and ingredient quantities are independently written home-cooking adaptations, not verbatim source recipes; prep_time_mins is a planning estimate and excludes soaking, marinating or chilling when the description says so.",
+    "New daily norms are optional per-person planning estimates on a 30-day month, not measured HIES values or dietary prescriptions.",
+    "Bread is an alternative to raw atta, coffee is an alternative to tea, and frozen vegetables can replace fresh vegetables; the current optimizer does not enforce mutual exclusion of these norms.",
+    "The application retains its pre-existing handling of essential=false and existing norms; all new preferred SKUs use gram-based weights to avoid adding unit-conversion errors.",
+    "Shelf-life figures assume appropriate storage: fresh meat refrigerated, frozen products continuously frozen, dry goods sealed, and dairy refrigerated/opened where applicable; tofu and coconut cream describe unopened shelf-stable packs.",
+    "Substitutes with different package sizes require quantity adjustment; the current app determines basket quantities and existing rows have not been altered."
+  ],
+  "sources": [
+    {
+      "id": "milk_prices",
+      "url": "https://greenvalley.pk/collections/milks",
+      "use": "Milk pricing reference; Olper's Lite Milk 1 L listed at PKR 379."
+    },
+    {
+      "id": "dairy_prices",
+      "url": "https://pandagrocery.online/",
+      "use": "Cream pricing reference; Haleeb 200 ml PKR 230, Nurpur 200 ml PKR 260 and MilkPak 200 ml PKR 280."
+    },
+    {
+      "id": "breakfast_prices",
+      "url": "https://lahorebasket.com/collections/breakfast-dairy",
+      "use": "Dawn bread and Young's mayonnaise reference; 200 ml mayonnaise listed at PKR 170."
+    },
+    {
+      "id": "frozen_prices",
+      "url": "https://hanshal.com/brands/knns",
+      "use": "K&N's names, sizes and sampled frozen-food prices; estimates elsewhere."
+    },
+    {
+      "id": "frozen_comparison",
+      "url": "https://behtreenqeemat.com/brand/kns",
+      "use": "K&N's nuggets, samosa and tender-pop price cross-check; these are comparison listings rather than checkout quotes."
+    },
+    {
+      "id": "soup_recipe",
+      "url": "https://foodfusion.com/recipe/chicken-corn-soup-with-chilli-oil/",
+      "use": "Reference for chicken, corn, egg and cornflour soup ingredient pattern; quantities and wording adapted independently."
+    },
+    {
+      "id": "chapli_recipe",
+      "url": "https://foodfusion.com/recipe/grilled-chicken-chapli-burger/",
+      "use": "Pakistani chapli-style recipe reference, not a claim that the beef recipe reproduces this chicken recipe."
+    },
+    {
+      "id": "nutrition",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-fruits-vegetables-and-fish",
+      "use": "Qualitative fresh-produce nutrition context; no exact branded nutrition values inferred."
+    },
+    {
+      "id": "hies",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/HIES-2024-25-Report-Final.pdf",
+      "use": "Official HIES context; the new planning estimates are not represented as transcribed HIES measurements."
+    },
+    {
+      "id": "wholewheat_pasta",
+      "url": "https://www.delmontefoods.in/products/italian/pasta",
+      "use": "Confirms whole-wheat spaghetti product line; Pakistani price and import availability remain estimates."
+    },
+    {
+      "id": "coconut_cream",
+      "url": "https://karausa.com/product/uht-coconut-cream/",
+      "use": "Confirms coconut cream product type; Pakistani retail price remains an estimate."
+    },
+    {
+      "id": "atta_pack_sizes",
+      "url": "https://sunridgefoods.com/product-catalogue/flour",
+      "use": "Manufacturer confirms 2 kg, 5 kg and 10 kg atta packs; new 2 kg pack avoids duplicating the existing 5 kg SKU."
+    },
+    {
+      "id": "maida_pack",
+      "url": "https://www.bakeparlorflours.com/product-page/maida-500g",
+      "use": "Manufacturer confirms the 500 g maida pack; price remains a market estimate, not a claim of matching this listing."
+    }
+  ],
+  "observed_listing_prices": [
+    {
+      "product_id": "PROD_241",
+      "price": 170,
+      "source_id": "breakfast_prices"
+    },
+    {
+      "product_id": "PROD_261",
+      "price": 379,
+      "source_id": "milk_prices"
+    },
+    {
+      "product_id": "PROD_263",
+      "price": 230,
+      "source_id": "dairy_prices"
+    },
+    {
+      "product_id": "PROD_264",
+      "price": 260,
+      "source_id": "dairy_prices"
+    },
+    {
+      "product_id": "PROD_268",
+      "price": 280,
+      "source_id": "dairy_prices"
+    },
+    {
+      "product_id": "PROD_316",
+      "price": 1465,
+      "source_id": "frozen_comparison"
+    },
+    {
+      "product_id": "PROD_317",
+      "price": 1120,
+      "source_id": "frozen_prices"
+    },
+    {
+      "product_id": "PROD_318",
+      "price": 1180,
+      "source_id": "frozen_prices"
+    },
+    {
+      "product_id": "PROD_320",
+      "price": 555,
+      "source_id": "frozen_prices"
+    },
+    {
+      "product_id": "PROD_321",
+      "price": 580,
+      "source_id": "frozen_prices"
+    },
+    {
+      "product_id": "PROD_322",
+      "price": 1210,
+      "source_id": "frozen_prices"
+    },
+    {
+      "product_id": "PROD_323",
+      "price": 1305,
+      "source_id": "frozen_prices"
+    },
+    {
+      "product_id": "PROD_324",
+      "price": 928,
+      "source_id": "frozen_comparison"
+    },
+    {
+      "product_id": "PROD_333",
+      "price": 1385,
+      "source_id": "frozen_comparison"
+    },
+    {
+      "product_id": "PROD_334",
+      "price": 1265,
+      "source_id": "frozen_prices"
+    }
+  ],
+  "baseline_file_sha256": {
+    "products.csv": "ee581504d6686db94af2c98013363aea1acfd6b068357b2edcaf2085cc4ebc96",
+    "recipes.json": "2ef6328bd958a9976797e0405e7f1e7095b08525f6fca8dd3b50d962591fd947",
+    "substitutions.csv": "331de885ec76796300e05d26fc4a617b73649dd7d4812a5bafca1cbfc653c34d",
+    "consumption_norms.json": "f8aaedd534d80264edd16ee0c2791b3d6bfd5a9478adb94e3a1f933984ea70ea"
+  }
+}

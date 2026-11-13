@@ -1,0 +1,302 @@
+{
+  "completed_date": "2026-11-16",
+  "counts": {
+    "products": 374,
+    "recipes": 85,
+    "substitutions": 247,
+    "norms": 25
+  },
+  "added": {
+    "products": 204,
+    "recipes": 50,
+    "substitutions": 219,
+    "norms": 9
+  },
+  "category_counts": {
+    "Baby & Household": 15,
+    "Bakery & Breakfast": 40,
+    "Beverages": 20,
+    "Dairy & Eggs": 32,
+    "Frozen Foods": 20,
+    "Fruits": 25,
+    "Grains & Pulses": 45,
+    "Meat & Poultry": 30,
+    "Oil & Ghee": 25,
+    "Pantry Essentials": 42,
+    "Spices & Seasoning": 35,
+    "Vegetables": 45
+  },
+  "out_of_stock": {
+    "total": 16,
+    "new": 10
+  },
+  "checks": {
+    "existing_product_rows_preserved": true,
+    "existing_recipes_preserved": true,
+    "existing_substitution_rows_preserved": true,
+    "existing_norm_entries_preserved": true,
+    "all_references_resolve": true,
+    "all_new_products_have_available_substitutes": true,
+    "all_unavailable_products_have_available_substitutes": true,
+    "category_targets_met": true,
+    "new_norm_monthly_arithmetic_consistent": true,
+    "application_source_unchanged": true
+  },
+  "tests": {
+    "baseline_passed": 95,
+    "final_passed": 105,
+    "final_failed": 0,
+    "final_skipped": 0,
+    "pre_rebuild_passed": 105,
+    "new_integrity_tests": 9,
+    "new_api_norms_test": 1,
+    "affected_tests_updated_with_user_authorization": [
+      "tests/test_api.py",
+      "tests/test_rag.py"
+    ],
+    "new_test_file": "tests/test_data_integrity.py",
+    "batch_runs": [
+      {
+        "label": "products_200",
+        "exit_code": 1,
+        "failed_tests": [
+          "test_api_health",
+          "test_api_catalog_endpoint",
+          "test_chroma_rag_initialization"
+        ],
+        "counts": {
+          "products": 200,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "products_230",
+        "exit_code": 1,
+        "failed_tests": [
+          "test_api_health",
+          "test_api_catalog_endpoint",
+          "test_chroma_rag_initialization"
+        ],
+        "counts": {
+          "products": 230,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "products_260",
+        "exit_code": 1,
+        "failed_tests": [
+          "test_api_health",
+          "test_api_catalog_endpoint",
+          "test_chroma_rag_initialization"
+        ],
+        "counts": {
+          "products": 260,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "products_290",
+        "exit_code": 1,
+        "failed_tests": [
+          "test_api_health",
+          "test_api_catalog_endpoint",
+          "test_chroma_rag_initialization"
+        ],
+        "counts": {
+          "products": 290,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "products_320",
+        "exit_code": 1,
+        "failed_tests": [
+          "test_api_health",
+          "test_api_catalog_endpoint",
+          "test_chroma_rag_initialization"
+        ],
+        "counts": {
+          "products": 320,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "products_350",
+        "exit_code": 1,
+        "failed_tests": [
+          "test_api_health",
+          "test_api_catalog_endpoint",
+          "test_chroma_rag_initialization"
+        ],
+        "counts": {
+          "products": 350,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "products_374",
+        "exit_code": 1,
+        "failed_tests": [
+          "test_api_health",
+          "test_api_catalog_endpoint",
+          "test_chroma_rag_initialization"
+        ],
+        "counts": {
+          "products": 374,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "products_374",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 35,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "recipes_45",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 45,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "recipes_55",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 55,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "recipes_65",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 65,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "recipes_75",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 75,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "recipes_85",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 85,
+          "substitutions": 28,
+          "norms": 16
+        }
+      },
+      {
+        "label": "substitutions",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 85,
+          "substitutions": 247,
+          "norms": 16
+        }
+      },
+      {
+        "label": "norms",
+        "exit_code": 0,
+        "failed_tests": [],
+        "counts": {
+          "products": 374,
+          "recipes": 85,
+          "substitutions": 247,
+          "norms": 25
+        }
+      }
+    ],
+    "history_note": "Initial product batches failed only old fixed-count assertions; the user authorized their update, and all subsequent batch runs and both final full-suite runs passed."
+  },
+  "vector_index": {
+    "products_indexed": 374,
+    "recipes_indexed": 85,
+    "exact_id_coverage": true,
+    "new_fruit_search": [
+      "PROD_296",
+      "PROD_169",
+      "PROD_291",
+      "PROD_309",
+      "PROD_311"
+    ],
+    "new_frozen_search": [
+      "PROD_334",
+      "PROD_316",
+      "PROD_317",
+      "PROD_324",
+      "PROD_322"
+    ],
+    "new_recipe_search": [
+      "REC_76",
+      "REC_77",
+      "REC_78"
+    ]
+  },
+  "environment": {
+    "runtime": ".venv/Scripts/python.exe",
+    "base_runtime": ".python/python.exe",
+    "dependencies": ".venv/Lib/site-packages",
+    "note": "Repaired the existing virtual-environment launcher and pyvenv.cfg to use bundled Python 3.12.7; installed package inventory was preserved. The full suite passes without a PYTHONPATH override.",
+    "powershell_test_command": ".\\.venv\\Scripts\\python.exe -m pytest tests\\ -v --tb=short",
+    "launcher_repair": {
+      "date": "2026-11-16",
+      "method": "python -I -m venv --upgrade --without-pip .venv",
+      "backup_directory": "C:\\Users\\maree\\AppData\\Local\\Temp\\stockup_venv_repair_a6fc9b981f854b508cec765f462b1cd1",
+      "packages_preserved": true,
+      "tests_passed": 105,
+      "tests_failed": 0
+    }
+  },
+  "data_sha256": {
+    "products.csv": "feb01925e64e631cdae78edea90bbf93956b6003de906d355b3394c2ab217a36",
+    "recipes.json": "8c8a22deb74394147484b83c4202f4dc0bed470e2d59a2a5a65c05bd9fa2b4d1",
+    "substitutions.csv": "3025b3df44fa1525ffcb8136264d36acf5e2dbf67baa1bcb4e2c95a415a60be9",
+    "consumption_norms.json": "e4203a9d9af0d3410963c13ab5454da231fd20ce3a0c2729696a3ef87251e73c",
+    "expansion_provenance.json": "e0450750e71f278057861b7e1741fd705c758eee0aec2d77ef0142d1b800d1c9"
+  },
+  "source_notes": "data/expansion_provenance.json"
+}
