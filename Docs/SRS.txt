@@ -1,0 +1,166 @@
+# SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+
+## Smart Grocery Shopping Agent (StockUp)
+**Category:** Part B — Applied / Data  
+**Document Type:** Software Requirements Specification  
+**Version:** 4.0 (Production React 19 + Flask Architecture, Expanded Datasets & Manual Search Handoff)
+
+---
+
+# 1. Introduction and Product Summary
+
+## 1.1 Purpose
+This Software Requirements Specification (SRS) defines the functional, data, and architectural requirements for the **Smart Grocery Shopping Agent (StockUp)**. The document specifies operational capabilities, dataset schemas (curated Pakistani catalog and recipes), software tech stack, constraint checking, optimization algorithms, and phased implementation lifecycle.
+
+## 1.2 Product Summary
+The Smart Grocery Shopping Agent is an intelligent web application designed to help Pakistani households and students generate budget-conscious, diet-compliant grocery baskets from simple English and Roman Urdu requests. 
+
+The application integrates:
+1. **Natural Language Understanding (LLM & Pydantic):** Parses unstructured prompts into strongly typed request schemas with multi-provider support (Gemini, OpenAI, Groq) and offline heuristic fallback.
+2. **Two-Layer Input Guardrails & Injection Defense:** Pre-flight sanitization, conversational context tolerance, domain keyword verification, and strict numeric boundary validation.
+3. **Semantic Knowledge Retrieval (RAG & ChromaDB):** Uses local sentence-transformers (`all-MiniLM-L6-v2`) and embedded vector collections in Chroma to retrieve semantically relevant recipes and products.
+4. **Deterministic Constraint Satisfaction (CSP):** Pure Python verification of hard constraints: budget limits, product availability, and strict dietary classifications.
+5. **Intelligent Optimization (Greedy & Genetic Algorithm):** Provides a deterministic Greedy Baseline solver for rapid, budget-compliant baskets (Version 1.0) and a custom Genetic Algorithm with configurable operators for multi-objective trade-offs (Version 3.0).
+6. **Modern Web UI & Analytics (React 19, TypeScript, Tailwind CSS v4 & SVG Analytics):** Displays conversational multi-turn chat, interactive quantity steppers, manual catalog search & insertion, structured budget advisory banners, dynamic SVG donut charts, and one-click CSV export.
+
+---
+
+# 2. Technology Stack and Library Justifications
+
+The system relies on an approved, lightweight tech stack designed for local execution without high compute overhead:
+
+| Library / Tool | Primary Role | Technical Justification |
+| :--- | :--- | :--- |
+| **React 19 + TypeScript** | Frontend Client Layer | High-performance single-page web app with strict type safety, modular component state, and real-time basket recalculation. |
+| **Vite 6 + Tailwind CSS v4** | Bundling & Styling Layer | Lightning-fast development server with HMR, `@tailwindcss/vite` zero-config utility styling, and production bundling. |
+| **oxlint** | Frontend Static Analysis | Rust-based high-speed linter verifying 0 errors and 0 warnings across frontend source files. |
+| **Flask 3.0+ & Flask-CORS** | Backend API Gateway | Lightweight Python REST server exposing `/api/plan`, `/api/catalog`, `/api/recipes`, `/api/norms`, and `/api/rag/search`. |
+| **Pandas** | Tabular Data Processing | High-performance manipulation of product catalogs, recipe ingredients, availability filters, and CSV export. |
+| **Pydantic** | Schema Validation | Guarantees that LLM-extracted parameters adhere to strict data types and valid numeric boundaries (`budget > 0`, `family_size >= 1`). |
+| **ChromaDB** | Local Vector Database | Lightweight, serverless embedded vector store running fully locally without Docker or external cloud services. |
+| **Sentence-Transformers** | Dense Vector Embeddings | Generates local CPU embeddings using `all-MiniLM-L6-v2` for semantic recipe search without incurring paid API costs. |
+| **LangChain Core & GenAI / OpenAI** | Model Orchestration | Provides unified interfaces for prompt formatting, local execution, and cloud fallback (Google Gemini / OpenAI / Groq). |
+| **Standard Library (`math`, `random`)** | Optimization & CSP | Native Python execution ensures that constraint checking and GA logic are transparent, testable, and verifiable with zero API tokens consumed. |
+
+---
+
+# 3. Datasets Specification
+
+The project uses four primary curated datasets adapted for Pakistani supermarket retail scope:
+
+## 3.1 Grocery Product Catalog (Pakistani Supermarket Localization)
+* **Source:** BigBasket Products Dataset (Kaggle), localized and expanded to **374 staple items** reflecting real-world Pakistani supermarket availability (Naheed Supermarket, Imtiaz Super Market, Chase Up, Metro Pakistan).
+* **Currency Parity & Price Mapping:** All catalog prices are calibrated against Karachi supermarket retail price surveys using the parity rule **1 INR = 3 PKR** (e.g., Dalda Cooking Oil 1L @ Rs. 610-660, Sunridge Whole Wheat Chakki Atta 5kg @ Rs. 850 / 10kg @ Rs. 1680, Daal Masoor @ Rs. 330/kg, Daal Chana @ Rs. 345/kg, Falak Super Basmati @ Rs. 420/kg, Tapal Danedar Tea 400g @ Rs. 480).
+* **Storage:** `data/products.csv`
+* **Schema:**
+  * `product_id`: Unique alphanumeric SKU (e.g., `PROD_001` to `PROD_374`)
+  * `product_name`: Standard commercial Pakistani product name (e.g., `National Masoor Dal`, `Dalda Pure Banaspati Ghee`, `Sunridge Chakki Atta`)
+  * `category`: Broad department (`Grains & Pulses`, `Oil & Ghee`, `Vegetables`, `Meat & Poultry`, `Dairy & Eggs`, `Bakery & Snacks`, `Spices, Sauces & Condiments`, `Beverages & Tea`, `Personal & Household Care`, `Snacks & Confectionery`)
+  * `sub_category`: Detailed classification (`Dals & Pulses`, `Rice & Rice Products`, `Atta, Flours & Sooji`, `Edible Oils`, `Fresh Vegetables`, `Fresh Poultry`, `Fresh Beef & Mutton`, `Milk & Cream`, `Spices & Masalas`, `Tea & Coffee`, etc.)
+  * `brand`: Authentic Pakistani manufacturer/brand (`National`, `Shan`, `Sunridge`, `Falak`, `Guard`, `Dalda`, `Habib`, `Mezan`, `Sufi`, `Nurpur`, `Adams`, `MeatOne`, `K&N's`, `Dawn`, `Tapal`, `Vital`, `Fauji`, `Bake Parlor`, `Kolson`, `Mitchell's`, `Shangrila`, `Rafhan`, `Pakola`, `Peak Freans`)
+  * `price`: Retail package price in Pakistani Rupees (PKR)
+  * `package_quantity`: Numeric physical quantity (e.g., `1000`, `500`, `1`)
+  * `package_unit`: Standard unit (`g`, `kg`, `ml`, `L`, `pcs`, `pack`, `dozen`)
+  * `package_size`: Formatted display string (e.g., `"1 kg"`, `"500 ml"`, `"12 pcs"`, `"5 kg"`)
+  * `availability`: Boolean in-stock flag (~5% set to `FALSE` to exercise substitutions)
+  * `dietary_tags`: Semicolon-delimited attributes (`vegetarian`, `vegan`, `halal`, `gluten-free`, `dairy-free`, `nut-free`)
+  * `description`: Descriptive summary ideal for vector embeddings
+  * `keywords`: Synonyms, Urdu terms, and vernacular keywords (e.g., `daal;lentils;chawal;roti;gosht;tail`)
+
+## 3.2 Recipe Knowledge Base (Pakistani Everyday Recipes)
+* **Source:** Curated Pakistani cuisine dataset expanded to **85 common everyday family meals**.
+* **Storage:** `data/recipes.json`
+* **Schema:**
+  * `recipe_id`: Unique identifier (e.g., `REC_01` to `REC_85`)
+  * `recipe_name`: Name of dish (e.g., `Daal Chawal`, `Chicken Karahi`, `Beef Nihari`, `Halwa Puri`, `Gajar Ka Halwa`)
+  * `cuisine`: Cultural classification (e.g., `Desi Traditional`, `Street Food`, `Festive`)
+  * `dietary_tags`: Applicable dietary labels
+  * `servings`: Base yield count (integer)
+  * `description`: Cooking and flavor summary used for semantic vector indexing
+  * `ingredients`: List of required items with name, quantity, and mapped `product_id`
+
+## 3.3 Curated Substitutions Dataset
+* **Storage:** `data/substitutions.csv`
+* **Schema:** `original_product_id`, `substitute_product_id`, `reason` (**247 curated pairs** for out-of-stock items, price relief, or vegetarian alternatives).
+
+## 3.4 Household Consumption Norms Dataset (HIES Benchmark)
+* **Source:** Pakistan Household Integrated Economic Survey (HIES) & National Dietary Guidelines Benchmark.
+* **Storage:** `data/consumption_norms.json`
+* **Purpose:** Defines per-capita daily and monthly baseline consumption rates across **25 staple categories** (Atta, Rice, Oil, Ghee, Pulses, Milk, Chicken, Beef, Mutton, Eggs, Tea, Sugar, etc.) so that the agent dynamically provisions realistic quantities for multi-person households and extended durations.
+* **Schema:** `staple_id`, `name`, `category`, `daily_grams_per_person`, `monthly_kg_per_person`, `unit`, `essential`, `dietary_type`, `preferred_skus`.
+
+---
+
+# 4. Problem Formulation (PEAS & Agent Type)
+
+* **Performance Measure:** 0 hard constraint violations, minimal total cost, high preference alignment, execution time < 5s.
+* **Environment:** Curated Pakistani products (`data/products.csv`), recipes (`data/recipes.json`), substitutions (`data/substitutions.csv`), and user-confirmed parameters.
+* **Actuators:** React 19 web application displaying itemized basket table, manual search & item addition, in-place quantity steppers, structured budget advisory banner, SVG category donut chart, and CSV download (`stockup_grocery_basket.csv`).
+* **Sensors:** Natural-language prompt, conversational chat input, solver controls (GA/Greedy, selection method, mutation operator), catalog prices, and availability booleans.
+* **Agent Type:** Utility-based agent enforcing hard constraints (CSP) and optimizing a multi-component utility/fitness function.
+
+---
+
+# 5. Functional Requirements and Class Responsibilities
+
+## 5.1 `RequestParser` (`src/parser.py`)
+* **FR-01: Natural-Language Parsing:** Extract unstructured input into a structured dictionary containing `budget`, `family_size`, `days`, `dietary_tags`, `required_items`, and `pantry_items`.
+* **FR-02: Pydantic Validation:** Validate extracted types using `ParsedRequestSchema`. Ensure positive bounds (`budget > 0`, `family_size >= 1`).
+* **FR-03: Multi-Provider Support:** Support Google Gemini, OpenAI, and Groq via environment variables in `.env`.
+* **FR-04: Offline Fallback:** If API keys are missing or network fails, parse prompt using regex heuristics so the system remains 100% operational offline.
+
+## 5.2 `CatalogRetriever` (`src/catalog.py`)
+* **FR-05: Catalog Lookup:** Ingest `data/products.csv`, `data/recipes.json`, `data/substitutions.csv`, and `data/consumption_norms.json`.
+* **FR-06: Keyword & Tag Search (V1):** Filter products by category, in-stock status, and dietary tags using keyword intersection.
+* **FR-07: Vector Store Search (V2):** Interface with ChromaDB and `sentence-transformers` (`all-MiniLM-L6-v2`) for semantic similarity retrieval over recipe and product texts.
+* **FR-08: Recipe Scaling & Pantry Deduction:** Scale ingredient quantities based on family size and exclude items matching user pantry inventory.
+* **FR-09: Substitution Lookup:** Retrieve curated alternative products when an item is unavailable or flagged for substitution.
+
+## 5.3 `ConstraintChecker` (`src/checker.py`)
+* **FR-10: Budget Constraint:** Deterministically verify that $\sum (\text{item.unit\_price} \times \text{item.quantity}) \le \text{budget}$.
+* **FR-11: Availability Enforcement:** Disallow out-of-stock products (`availability == FALSE`) in valid baskets.
+* **FR-12: Dietary Compliance:** Strictly exclude products violating mandatory user dietary tags.
+* **FR-13: Pure Python Arithmetic:** All currency and quantity calculations must be executed strictly in Python. The LLM is prohibited from calculating prices.
+
+## 5.4 `BasketOptimizer` (`src/optimizer.py`)
+* **FR-14: Greedy Baseline Solver (V1):** Select the cheapest eligible in-stock product satisfying each requirement. If total cost exceeds budget, report deficit and explain infeasibility.
+* **FR-15: Multi-Objective Fitness Evaluation:**
+  $$F(B) = w_{\text{pref}} \cdot P(B) + w_{\text{cov}} \cdot M(B) - w_{\text{cost}} \cdot \left(\frac{\text{Total Cost}}{\text{Budget}}\right) - \text{Penalty}$$
+* **FR-16: Genetic Algorithm Optimization (V3):** Evolve population of candidate baskets over 40 generations using configurable selection methods, uniform crossover, mutations, and CSP constraint repair.
+
+## 5.5 Modern Web Client & REST Gateway (`frontend/src/App.tsx`, `server.py`)
+* **FR-17: Conversational Chat Interface:** Natural language input with multi-turn conversational history and prompt suggestions.
+* **FR-18: Real-Time Basket Management & Steppers:** Interactive `[-]` and `[+]` quantity buttons and single-click row selection for removal with instant basket recalculation.
+* **FR-19: Analytics & Visualizations:** Dynamic SVG Donut chart, spend-by-category bars, smart substitution cards, and full-screen recipe modal inspector.
+* **FR-20: CSV Export:** One-click download of verified shopping list as `stockup_grocery_basket.csv`.
+* **FR-21: Manual Catalog Item Search & Insertion:** Search input querying `/api/catalog` across commercial titles, regional Urdu names, brands, and categories. Allows adding new items (tagged `"Manually added"`) or incrementing quantities with instant `recalculateAndValidate` execution.
+* **FR-22: Structured Budget Advisory Card:** Contextual alert card replacing cramped bullet lists. Dynamically displays red theme with dedicated `Rs. X over` badge when over-budget, amber for other constraints, wrapped violation items, and actionable reduction tips.
+* **FR-23: Two-Layer Input Guardrails:** Pre-flight sanity validation (`validate_prompt_preflight`) checking length, control characters, prompt injection patterns, and domain keyword relevance (with conversational edit awareness), plus Layer 2 boundary validation (`validate_request`).
+* **FR-24: Interactive Solver & Operator Controls:** Navbar controls to switch between GA and Greedy Baseline, and configure Selection methods (Tournament, Roulette, Rank) and Mutation operators (Swap, Scramble, Inverse).
+
+---
+
+# 6. Phased Implementation Roadmap
+
+* **Version 1.0 (Core Baseline MVP - Operational):**
+  * Localized Pakistani catalog & recipe ingestion.
+  * Pydantic-validated request parser with offline fallback.
+  * Deterministic rule-based constraint checker.
+  * Greedy cheapest-feasible baseline optimizer.
+  * Initial prototype UI with Plotly analytics and CSV export.
+* **Version 2.0 (Recipe RAG & Vector Retrieval):**
+  * ChromaDB vector database integration indexing Recipe and Product descriptions.
+  * Local `sentence-transformers` (`all-MiniLM-L6-v2`) embeddings.
+  * Open semantic queries (*"healthy high-protein vegetarian meals"*).
+* **Version 3.0 (Genetic Algorithm & Academic Benchmarks):**
+  * Custom Genetic Algorithm multi-objective optimizer.
+  * 20-scenario benchmark harness comparing GA vs. Greedy Baseline across 220 runs.
+  * Comparative grouped bar charts for cost, runtime, and preference scores.
+* **Version 4.0 (Decoupled Production Architecture & Feature Enhancements):**
+  * Production React 19 + TypeScript + Vite 6 + Tailwind CSS v4 single-page application served via Flask REST API.
+  * Expanded datasets: 374 products, 85 recipes, 247 substitutions, 25 HIES benchmarks.
+  * In-place basket editing with package steppers and row selection for deletion.
+  * Manual catalog item search and insertion with automatic cart recalculation.
+  * Structured budget advisory card with dedicated over-budget badge and tips.
+  * Two-layer input guardrails with prompt injection protection.
+  * Dynamic navbar AI solver and genetic operator controls.
