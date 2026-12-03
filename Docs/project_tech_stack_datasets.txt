@@ -1,0 +1,83 @@
+================================================================================
+SMART GROCERY SHOPPING AGENT (STOCKUP) - TECH STACK, LIBRARIES & DATASETS GUIDE
+================================================================================
+
+1. DATASETS & SCOPE (PRODUCTION STATUS)
+--------------------------------------------------------------------------------
+A. Grocery Product Catalog (`data/products.csv` — 374 items):
+   - Localized to Pakistani retail supermarkets (Naheed, Imtiaz, Chase Up).
+   - Commercial brands: National, Shan, Dalda, Sunridge, MeatOne, Olper's, Adams,
+     Dawn, Tapal, Vital, Fauji, Bake Parlor, Kolson, Pakola, Peak Freans, etc.
+   - Structured metrics: package_quantity, package_unit, package_size.
+   - Prices converted and calibrated in PKR via 1 INR = 3 PKR parity rule.
+   - In-stock availability flags (~5% set to False to exercise substitutions).
+   - Semicolon-delimited dietary tags (vegetarian, vegan, halal, gluten-free, dairy-free, nut-free).
+
+B. Recipe Knowledge Base (`data/recipes.json` — 85 meals):
+   - Everyday Pakistani family dishes (Chicken Biryani, Karahi, Nihari, Daal Chawal,
+     Halwa Puri, Gajar Ka Halwa, Chapli Kabab, Haleem, etc.).
+   - Structured ingredients linked to catalog product_ids for automated scaling and pantry deduction.
+
+C. Curated Substitutions Dataset (`data/substitutions.csv` — 247 pairs):
+   - Mapped alternatives for out-of-stock items, price relief, or dietary alternatives with explanatory rationales.
+
+D. Household Consumption Norms (`data/consumption_norms.json` — 25 staple categories):
+   - Benchmark intake rates from the Pakistan Household Integrated Economic Survey (HIES)
+     and national dietary guidelines to dynamically scale staples for family sizes and planning horizons.
+
+
+2. ARCHITECTURE, LIBRARIES & ROLES
+--------------------------------------------------------------------------------
+A. Frontend Client Layer (React 19 + TypeScript + Vite 6 + Tailwind CSS v4):
+   - Role: Single-Page Application (`frontend/src/App.tsx`).
+   - Why: Strict type safety, reactive state management, instantaneous client-side basket recalculation.
+   - Features: Multi-turn chat assistant, interactive package steppers ([-] and [+]),
+     row selection for removal, manual catalog keyword search & addition, structured budget advisory banner,
+     dynamic SVG donut chart, and one-click CSV export (`stockup_grocery_basket.csv`).
+   - Linting: `oxlint` enforcing zero warnings and zero errors.
+
+B. Backend REST API Gateway (Flask 3.0+ & Flask-CORS):
+   - Role: Lightweight API server (`server.py`) serving `/api/plan`, `/api/catalog`,
+     `/api/recipes`, `/api/norms`, `/api/rag/search`, and static assets from `frontend/dist/`.
+
+C. Input Guardrails (`src/guardrails.py`):
+   - Role: Two-layer pre-flight sanitation and deterministic boundary validation.
+   - Why: Protects against malformed input, prompt injection attempts, extreme bounds,
+     and unsubsistent budgets while allowing natural conversational follow-up modifications.
+
+D. pydantic:
+   - Role: Schema validation and structured LLM extraction (`ParsedRequestSchema`).
+
+E. chromadb & sentence-transformers:
+   - Role: Local embedded vector database and dense vector embeddings (`all-MiniLM-L6-v2`)
+     for semantic product and recipe retrieval running purely on local CPU.
+
+F. google-genai / openai / groq & Offline Heuristic Fallback:
+   - Role: NLP parameter extraction with regex fallback ensuring 100% offline availability.
+
+G. pandas:
+   - Role: Tabular dataset ingestion, masking, and export.
+
+H. Python Standard Library (math, random, dataclasses):
+   - Role: Deterministic CSP constraint checking (`src/checker.py`) and Genetic Algorithm
+     optimization (`src/optimizer.py`) with zero external API tokens consumed for math or search.
+
+I. legacy/streamlit_app.py:
+   - Role: Maintained for historical prototype reference and initial V1 demonstration.
+
+
+3. SUMMARY REQUIREMENTS
+--------------------------------------------------------------------------------
+flask>=3.0.0
+flask-cors>=5.0.0
+pandas>=2.2.0
+pydantic>=2.7.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+langchain-core>=0.2.0
+google-genai>=0.1.0
+openai>=1.30.0
+python-dotenv>=1.0.0
+matplotlib>=3.8.0
+pytest>=8.2.0
+================================================================================
