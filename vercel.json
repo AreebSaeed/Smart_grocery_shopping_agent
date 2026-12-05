@@ -15,7 +15,10 @@
       "root": "frontend",
       "framework": "hono",
       "entrypoint": "server.js",
-      "buildCommand": "npm run build && node -e \"require('node:fs').cpSync('dist', 'public', { recursive: true })\"",
+      "buildCommand": "npm run build",
+      "functions": {
+        "server.js": { "includeFiles": "dist/**" }
+      },
       "bindings": [
         { "type": "service", "service": "app", "format": "url", "env": "STOCKUP_APP_URL" }
       ]

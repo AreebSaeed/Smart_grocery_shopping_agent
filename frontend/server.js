@@ -1,4 +1,6 @@
 import { Hono } from "hono";
+import { readFile } from "node:fs/promises";
+import { extname } from "node:path";
 
 const methodsByPath = new Map([
   ["/api/health", ["GET", "HEAD"]],
@@ -10,6 +12,14 @@ const methodsByPath = new Map([
 ]);
 
 const frontend = new Hono();
+
+const contentTypes = {
+  ".html": "text/html; charset=utf-8",
+  ".js": "text/javascript; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".png": "image/png",
+  ".svg": "image/svg+xml",
+};
 
 frontend.all("/api/*", async ({ req: { raw: request } }) => {
   const { pathname, search } = new URL(request.url);
@@ -51,6 +61,32 @@ frontend.all("/api/*", async ({ req: { raw: request } }) => {
   } catch {
     return Response.json({ error: "Planning API did not respond" }, { status: 502 });
   }
+});
+
+async function serveBuildFile(filename, immutable = false) {
+  try {
+    const content = await readFile(new URL(`./dist/${filename}`, import.meta.url));
+    return new Response(content, {
+      headers: {
+        "content-type": contentTypes[extname(filename)],
+        "cache-control": immutable ? "public, max-age=31536000, immutable" : "no-cache",
+      },
+    });
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    return new Response("File not found", { status: 404 });
+  }
+}
+
+frontend.get("/", () => serveBuildFile("index.html"));
+frontend.get("/index.html", () => serveBuildFile("index.html"));
+for (const filename of ["favicon.svg", "icons.svg", "stockup_logo.png"]) {
+  frontend.get(`/${filename}`, () => serveBuildFile(filename));
+}
+frontend.get("/assets/:filename", (context) => {
+  const filename = context.req.param("filename");
+  if (!/^[\w-]+\.(js|css|png|svg)$/.test(filename)) return context.notFound();
+  return serveBuildFile(`assets/${filename}`, true);
 });
 
 export default frontend;
