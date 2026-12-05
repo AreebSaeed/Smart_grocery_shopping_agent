@@ -123,7 +123,9 @@ npm --prefix frontend run build
 
 ### Deploy on Vercel
 
-Import the GitHub repository into Vercel with the root directory set to the repository root. The settings in `vercel.json` build the React app and deploy the Flask API under the same domain.
+Import the GitHub repository into Vercel using the **Services** preset and the repository root. The public `frontend` service serves the React app and handles `/api/*` requests. Its server-side function forwards supported API requests to the internal Flask `app` service using the `STOCKUP_APP_URL` binding. Vercel supplies this variable at runtime.
+
+Run `vercel dev` from the repository root to test both services together. For standalone Vite development, run Flask and Vite in separate terminals as described above.
 
 The deployment defaults to the offline parser and uses keyword search over the bundled catalog and recipes. A Vercel deployment can use a hosted parser by setting `DEFAULT_LLM_PROVIDER` and the corresponding API key in the project's environment variables. Local installs with `requirements-local.txt` use ChromaDB for semantic search.
 

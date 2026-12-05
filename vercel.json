@@ -1,10 +1,26 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "flask",
-  "buildCommand": "npm --prefix frontend ci && npm --prefix frontend run build -- --outDir ../public",
-  "functions": {
-    "server.py": {
-      "excludeFiles": "{Docs/**,evaluation/**,benchmark_evaluation.py,frontend/**,public/**}"
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "flask",
+      "entrypoint": "server:app",
+      "functions": {
+        "server.py": {
+          "excludeFiles": "{Docs/**,evaluation/**,benchmark_evaluation.py,frontend/**,public/**,chat_transcript.html,StockUp_Project_Chat_and_Architecture_Guide.pdf}"
+        }
+      }
+    },
+    "frontend": {
+      "root": "frontend",
+      "framework": "vite",
+      "bindings": [
+        { "type": "service", "service": "app", "format": "url", "env": "STOCKUP_APP_URL" }
+      ]
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": { "service": "frontend", "path": "/api/proxy" } },
+    { "source": "/(.*)", "destination": { "service": "frontend" } }
+  ]
 }
