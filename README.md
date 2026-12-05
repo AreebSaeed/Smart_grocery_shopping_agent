@@ -123,7 +123,7 @@ npm --prefix frontend run build
 
 ### Deploy on Vercel
 
-Import the GitHub repository into Vercel using the **Services** preset and the repository root. The public `frontend` service serves the React app and handles `/api/*` requests. Its server-side function forwards supported API requests to the internal Flask `app` service using the `STOCKUP_APP_URL` binding. Vercel supplies this variable at runtime.
+Import the GitHub repository into Vercel using the **Services** preset and the repository root. The public `frontend` service uses Vite to build the React app and Hono to handle `/api/*` requests. Hono forwards supported API requests to the internal Flask `app` service using the `STOCKUP_APP_URL` binding. Vercel supplies this variable at runtime.
 
 Run `vercel dev` from the repository root to test both services together. For standalone Vite development, run Flask and Vite in separate terminals as described above.
 

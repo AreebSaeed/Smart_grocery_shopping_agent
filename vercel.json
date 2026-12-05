@@ -13,14 +13,15 @@
     },
     "frontend": {
       "root": "frontend",
-      "framework": "vite",
+      "framework": "hono",
+      "entrypoint": "server.js",
+      "buildCommand": "npm run build && node -e \"require('node:fs').cpSync('dist', 'public', { recursive: true })\"",
       "bindings": [
         { "type": "service", "service": "app", "format": "url", "env": "STOCKUP_APP_URL" }
       ]
     }
   },
   "rewrites": [
-    { "source": "/api/:path*", "destination": { "service": "frontend", "path": "/api/proxy" } },
     { "source": "/(.*)", "destination": { "service": "frontend" } }
   ]
 }
