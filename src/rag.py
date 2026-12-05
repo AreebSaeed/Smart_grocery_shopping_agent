@@ -8,7 +8,6 @@ common_dishes, nutrition_profile, prep_time).
 
 from pathlib import Path
 from typing import List, Optional
-import chromadb
 from src.catalog import CatalogRetriever
 from src.models import Recipe, Product
 
@@ -17,7 +16,55 @@ DEFAULT_CHROMA_DIR = PROJECT_ROOT / "data" / "chroma_db"
 SCHEMA_VERSION = "v2_enriched"
 
 
-class ChromaRAG:
+class CatalogRAG:
+    """Retrieves planning context from bundled datasets without a vector store."""
+
+    def __init__(self, catalog: CatalogRetriever):
+        self.catalog = catalog
+
+    def search_recipes(self, query: str, n_results: int = 3,
+                       dietary_tags: Optional[List[str]] = None,
+                       meal_type: Optional[str] = None) -> List[Recipe]:
+        if not query.strip():
+            return []
+        matches = self.catalog.search_recipes(query, dietary_tags=dietary_tags)
+        return [recipe for recipe in matches if not meal_type or recipe.meal_type == meal_type][:n_results]
+
+    def search_products(self, query: str, n_results: int = 5,
+                        dietary_tags: Optional[List[str]] = None,
+                        meal_type: Optional[str] = None) -> List[Product]:
+        if not query.strip():
+            return []
+        matches = self.catalog.search_products(query, dietary_tags=dietary_tags)
+        return [product for product in matches if not meal_type or product.meal_type == meal_type][:n_results]
+
+    def get_rag_context(self,
+                        query: str,
+                        dietary_tags: Optional[List[str]] = None,
+                        basket_type: Optional[str] = None) -> str:
+        """Constructs an augmented RAG context summarizing recipe and product matches."""
+        target_meal_type = "snack/refreshment" if basket_type == "snacks" else None
+        matched_recipes = self.search_recipes(query, n_results=3, dietary_tags=dietary_tags, meal_type=target_meal_type)
+        matched_products = self.search_products(query, n_results=4, dietary_tags=dietary_tags, meal_type=target_meal_type)
+
+        context_parts = []
+        if matched_recipes:
+            context_parts.append("Relevant Pakistani Recipes:")
+            for r in matched_recipes:
+                ing_names = [i.name for i in r.ingredients[:4]]
+                course_str = getattr(r, "course", "Main Course")
+                context_parts.append(f" - {r.recipe_name} ({r.cuisine} · {course_str}): {r.description} Key items: {', '.join(ing_names)}")
+
+        if matched_products:
+            context_parts.append("Available Catalog Products:")
+            for p in matched_products:
+                regional = f" ({p.regional_name})" if getattr(p, "regional_name", "") else ""
+                context_parts.append(f" - {p.product_name}{regional} ({p.package_size}) @ Rs. {p.price:.0f} [{p.category}]")
+
+        return "\n".join(context_parts)
+
+
+class ChromaRAG(CatalogRAG):
     """Manages embedded ChromaDB vector collections for semantic recipe and product retrieval."""
 
     def __init__(self,
@@ -25,7 +72,9 @@ class ChromaRAG:
                  persist_dir: Optional[Path] = DEFAULT_CHROMA_DIR,
                  in_memory: bool = False,
                  reindex: bool = False):
-        self.catalog = catalog or CatalogRetriever()
+        import chromadb
+
+        super().__init__(catalog or CatalogRetriever())
         self.persist_dir = persist_dir
 
         if in_memory:
@@ -214,28 +263,3 @@ class ChromaRAG:
                     break
 
         return matched_prods
-
-    def get_rag_context(self,
-                        query: str,
-                        dietary_tags: Optional[List[str]] = None,
-                        basket_type: Optional[str] = None) -> str:
-        """Constructs an augmented RAG context summarizing semantic matches."""
-        target_meal_type = "snack/refreshment" if basket_type == "snacks" else None
-        matched_recipes = self.search_recipes(query, n_results=3, dietary_tags=dietary_tags, meal_type=target_meal_type)
-        matched_products = self.search_products(query, n_results=4, dietary_tags=dietary_tags, meal_type=target_meal_type)
-
-        context_parts = []
-        if matched_recipes:
-            context_parts.append("Relevant Pakistani Recipes:")
-            for r in matched_recipes:
-                ing_names = [i.name for i in r.ingredients[:4]]
-                course_str = getattr(r, "course", "Main Course")
-                context_parts.append(f" - {r.recipe_name} ({r.cuisine} · {course_str}): {r.description} Key items: {', '.join(ing_names)}")
-
-        if matched_products:
-            context_parts.append("Available Catalog Products:")
-            for p in matched_products:
-                regional = f" ({p.regional_name})" if getattr(p, "regional_name", "") else ""
-                context_parts.append(f" - {p.product_name}{regional} ({p.package_size}) @ Rs. {p.price:.0f} [{p.category}]")
-
-        return "\n".join(context_parts)

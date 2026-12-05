@@ -83,7 +83,7 @@ Clone this repository from GitHub and run these commands from its root.
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-local.txt
 npm --prefix frontend ci
 ```
 
@@ -120,6 +120,12 @@ npm --prefix frontend run dev
 npm --prefix frontend run lint
 npm --prefix frontend run build
 ```
+
+### Deploy on Vercel
+
+Import the GitHub repository into Vercel with the root directory set to the repository root. The settings in `vercel.json` build the React app and deploy the Flask API under the same domain.
+
+The deployment defaults to the offline parser and uses keyword search over the bundled catalog and recipes. A Vercel deployment can use a hosted parser by setting `DEFAULT_LLM_PROVIDER` and the corresponding API key in the project's environment variables. Local installs with `requirements-local.txt` use ChromaDB for semantic search.
 
 ## 🔌 API Endpoints
 

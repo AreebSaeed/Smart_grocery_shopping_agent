@@ -23,7 +23,9 @@ OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini").strip()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "").strip()
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile").strip()
-DEFAULT_LLM_PROVIDER = os.getenv("DEFAULT_LLM_PROVIDER", "gemini").lower().strip()
+DEFAULT_LLM_PROVIDER = os.getenv(
+    "DEFAULT_LLM_PROVIDER", "offline" if os.getenv("VERCEL") == "1" else "gemini"
+).lower().strip()
 
 # Default Application Parameters
 DEFAULT_BUDGET = 5000.0  # PKR

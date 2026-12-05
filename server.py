@@ -24,9 +24,10 @@ from src.catalog import CatalogRetriever
 from src.checker import ConstraintChecker
 from src.optimizer import BasketOptimizer
 from src.parser import RequestParser
-from src.rag import ChromaRAG
+from src.rag import CatalogRAG, ChromaRAG
 from src.guardrails import validate_prompt_preflight, validate_request, GUARDRAIL_ERROR_MESSAGES
 from src.config import (
+    DEFAULT_LLM_PROVIDER,
     MAX_REQUEST_BODY_BYTES,
     MAX_POP_SIZE,
     MAX_GENERATIONS,
@@ -136,7 +137,7 @@ def check_request_size():
 # Initialize singletons
 catalog = CatalogRetriever()
 optimizer = BasketOptimizer()
-rag = ChromaRAG(catalog=catalog)
+rag = CatalogRAG(catalog) if os.getenv("VERCEL") == "1" else ChromaRAG(catalog=catalog)
 
 DEPT_COLORS = {
     "Protein": "#e8713a",
@@ -184,7 +185,7 @@ def generate_plan():
     t0 = time.time()
     data = request.get_json() or {}
     user_prompt = data.get("prompt", "Plan 7 days for 2 people who eat non-veg").strip()
-    provider = data.get("provider", "offline" if app.config.get("TESTING") else os.getenv("DEFAULT_LLM_PROVIDER", "gemini"))
+    provider = data.get("provider", "offline" if app.config.get("TESTING") else DEFAULT_LLM_PROVIDER)
     strategy = data.get("strategy", "balanced")
     opt_mode = data.get("optimizer", "ga").lower().strip()
     sel_method = data.get("selection", "tournament").lower().strip()
